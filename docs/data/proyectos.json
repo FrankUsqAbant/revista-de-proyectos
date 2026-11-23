@@ -1,6 +1,21 @@
 {
-  "actualizado": "2026-11-21",
+  "actualizado": "2026-11-23",
   "proyectos": [
+    {
+      "name": "frank-abanto",
+      "description": "Frank Abanto — portafolio de un solo archivo: titular bordado con canvas y WebGL, y proyectos leídos de GitHub",
+      "githubUrl": "https://github.com/FrankUsqAbant/frank-abanto",
+      "liveUrl": "https://frank-abanto.pages.dev",
+      "language": "HTML",
+      "stars": 1,
+      "tags": [
+        "Cloudflare-pages",
+        "Html5",
+        "Webgl"
+      ],
+      "updatedAt": "2026-11-23",
+      "createdAt": "2026-11-15"
+    },
     {
       "name": "LeerEsPensar",
       "description": "LeerEsPensar — biblioteca para el grupo de Facebook: los miembros pueden leer en línea o descargar los libros que quieran.",
@@ -26,21 +41,6 @@
       ],
       "updatedAt": "2026-11-20",
       "createdAt": "2026-08-04"
-    },
-    {
-      "name": "frank-abanto",
-      "description": "Frank Abanto — portafolio de un solo archivo: titular bordado con canvas y WebGL, y proyectos leídos de GitHub",
-      "githubUrl": "https://github.com/FrankUsqAbant/frank-abanto",
-      "liveUrl": "https://frank-abanto.pages.dev",
-      "language": "HTML",
-      "stars": 1,
-      "tags": [
-        "Cloudflare-pages",
-        "Html5",
-        "Webgl"
-      ],
-      "updatedAt": "2026-11-20",
-      "createdAt": "2026-11-15"
     },
     {
       "name": "PokeAPI",
@@ -280,9 +280,9 @@
     }
   ],
   "imagenes": {
+    "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
     "LeerEsPensar": "https://raw.githubusercontent.com/FrankUsqAbant/LeerEsPensar/main/docs/hero.webp",
     "FrankUsqAbant.github.io": "https://raw.githubusercontent.com/FrankUsqAbant/FrankUsqAbant.github.io/main/assets/og.jpg",
-    "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
     "PokeAPI": "https://raw.githubusercontent.com/FrankUsqAbant/PokeAPI/main/img/preview.webp",
     "concepto-un-dia": "https://raw.githubusercontent.com/FrankUsqAbant/concepto-un-dia/main/docs/preview.webp",
     "jireh-pasteleria": "https://raw.githubusercontent.com/FrankUsqAbant/jireh-pasteleria/main/docs/preview.webp",
