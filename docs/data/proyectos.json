@@ -1,6 +1,108 @@
 {
-  "actualizado": "2026-11-23",
+  "actualizado": "2026-11-24",
   "proyectos": [
+    {
+      "name": "Proyecto-Library",
+      "description": "Read is to Think — biblioteca digital de clásicos de dominio público con Next.js, TypeScript y Tailwind CSS · Proyecto de práctica",
+      "githubUrl": "https://github.com/FrankUsqAbant/Proyecto-Library",
+      "liveUrl": "https://frankusqabant.github.io/Proyecto-Library/",
+      "language": "TypeScript",
+      "stars": 0,
+      "tags": [
+        "Github-pages",
+        "Nextjs",
+        "React",
+        "Tailwindcss",
+        "Typescript"
+      ],
+      "updatedAt": "2026-11-24",
+      "createdAt": "2026-07-22"
+    },
+    {
+      "name": "astro-sitio-web",
+      "description": "Hogwarts Legacy Fan Site — sitio estático rápido construido con Astro y componentes React · Proyecto de práctica",
+      "githubUrl": "https://github.com/FrankUsqAbant/astro-sitio-web",
+      "liveUrl": "https://frankusqabant.github.io/astro-sitio-web/",
+      "language": "Astro",
+      "stars": 1,
+      "tags": [
+        "Astro",
+        "Github-pages",
+        "React",
+        "Static-site",
+        "Typescript"
+      ],
+      "updatedAt": "2026-11-24",
+      "createdAt": "2025-11-22"
+    },
+    {
+      "name": "starter-project-eleventy",
+      "description": "Eleventy Starter — plantilla base para sitios estáticos rápidos con 11ty, Markdown, Nunjucks y modo oscuro · Proyecto de práctica",
+      "githubUrl": "https://github.com/FrankUsqAbant/starter-project-eleventy",
+      "liveUrl": "https://frankusqabant.github.io/starter-project-eleventy/",
+      "language": "Nunjucks",
+      "stars": 1,
+      "tags": [
+        "11ty",
+        "Eleventy",
+        "Github-pages",
+        "Nunjucks",
+        "Static-site"
+      ],
+      "updatedAt": "2026-11-24",
+      "createdAt": "2024-08-22"
+    },
+    {
+      "name": "parallax",
+      "description": "Marvel Parallax Experience — sitio interactivo con animaciones de profundidad al hacer scroll con Lax.js · Proyecto de práctica",
+      "githubUrl": "https://github.com/FrankUsqAbant/parallax",
+      "liveUrl": "https://frankusqabant.github.io/parallax/",
+      "language": "CSS",
+      "stars": 2,
+      "tags": [
+        "Css3",
+        "Html5",
+        "Javascript",
+        "Lax-js",
+        "Parallax"
+      ],
+      "updatedAt": "2026-11-24",
+      "createdAt": "2022-07-15"
+    },
+    {
+      "name": "PokeAPI",
+      "description": "Pokédex Next-Gen — explorador interactivo de los 151 Pokémon de Kanto con filtros por tipo y datos de PokéAPI · Proyecto de práctica",
+      "githubUrl": "https://github.com/FrankUsqAbant/PokeAPI",
+      "liveUrl": "https://frankusqabant.github.io/PokeAPI/",
+      "language": "CSS",
+      "stars": 0,
+      "tags": [
+        "Css3",
+        "Github-pages",
+        "Javascript",
+        "Pokeapi",
+        "Rest-api"
+      ],
+      "updatedAt": "2026-11-24",
+      "createdAt": "2025-03-22"
+    },
+    {
+      "name": "pagina-taller-maquetacion",
+      "description": "Portafolio CV Vanilla — maquetación editorial con HTML, CSS y JavaScript sin frameworks · Proyecto de práctica",
+      "githubUrl": "https://github.com/FrankUsqAbant/pagina-taller-maquetacion",
+      "liveUrl": "https://frankusqabant.github.io/pagina-taller-maquetacion/portafolio-cv/",
+      "language": "CSS",
+      "stars": 1,
+      "tags": [
+        "Css3",
+        "Github-pages",
+        "Html5",
+        "Javascript",
+        "Responsive-design"
+      ],
+      "updatedAt": "2026-11-24",
+      "createdAt": "2022-04-18"
+    },
     {
       "name": "frank-abanto",
       "description": "Frank Abanto — portafolio de un solo archivo: titular bordado con canvas y WebGL, y proyectos leídos de GitHub",
@@ -13,47 +115,25 @@
         "Html5",
         "Webgl"
       ],
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-24",
       "createdAt": "2026-11-15"
     },
     {
-      "name": "LeerEsPensar",
-      "description": "LeerEsPensar — biblioteca para el grupo de Facebook: los miembros pueden leer en línea o descargar los libros que quieran.",
-      "githubUrl": "https://github.com/FrankUsqAbant/LeerEsPensar",
-      "liveUrl": null,
-      "language": "TypeScript",
-      "stars": 1,
-      "tags": [
-        "TypeScript"
-      ],
-      "updatedAt": "2026-11-21",
-      "createdAt": "2026-11-20"
-    },
-    {
       "name": "FrankUsqAbant.github.io",
-      "description": "Tarjeta digital en estilo terminal: redes, código QR, contacto (vCard) y compartir. Sin frameworks, 43 KB",
+      "description": "Tarjeta Digital Terminal — tarjeta personal con redes, código QR y descarga de contacto vCard sin frameworks (43 KB)",
       "githubUrl": "https://github.com/FrankUsqAbant/FrankUsqAbant.github.io",
       "liveUrl": "https://frankusqabant.github.io/",
       "language": "HTML",
       "stars": 1,
       "tags": [
-        "HTML"
+        "Css3",
+        "Github-pages",
+        "Html5",
+        "Javascript",
+        "Vcard"
       ],
       "updatedAt": "2026-11-20",
       "createdAt": "2026-08-04"
-    },
-    {
-      "name": "PokeAPI",
-      "description": "PokeAPI — explorador de los 151 Pokémon de primera generación con datos de la API pública",
-      "githubUrl": "https://github.com/FrankUsqAbant/PokeAPI",
-      "liveUrl": "https://frankusqabant.github.io/PokeAPI/",
-      "language": "CSS",
-      "stars": 0,
-      "tags": [
-        "CSS"
-      ],
-      "updatedAt": "2026-11-18",
-      "createdAt": "2025-03-22"
     },
     {
       "name": "concepto-un-dia",
@@ -120,46 +200,21 @@
       "createdAt": "2026-11-08"
     },
     {
-      "name": "document-student",
-      "description": "WOU Academic Document Studio — generador de documentos académicos oficiales de Western Oregon University (React + TypeScript)",
-      "githubUrl": "https://github.com/FrankUsqAbant/document-student",
-      "liveUrl": "https://frankusqabant.github.io/document-student/",
-      "language": "TypeScript",
-      "stars": 1,
-      "tags": [
-        "TypeScript"
-      ],
-      "updatedAt": "2026-11-17",
-      "createdAt": "2026-03-02"
-    },
-    {
       "name": "simple-yoga-elite",
-      "description": "Santuario de Yoga Elite — web wellness de estilo boutique con diseño sereno",
+      "description": "Santuario de Yoga Elite — web boutique de bienestar con estética serena construida en React · Proyecto demo",
       "githubUrl": "https://github.com/FrankUsqAbant/simple-yoga-elite",
       "liveUrl": "https://frankusqabant.github.io/simple-yoga-elite/",
       "language": "JavaScript",
       "stars": 1,
       "tags": [
-        "Aurora-protocol",
+        "Github-pages",
+        "Javascript",
         "Luxury-ui",
         "React",
-        "Yoga-elite"
+        "Wellness"
       ],
       "updatedAt": "2026-11-17",
       "createdAt": "2026-03-13"
-    },
-    {
-      "name": "pagina-taller-maquetacion",
-      "description": "Portafolio personal de Frank Abanto — Frontend Developer. HTML, CSS y JavaScript vanilla, sin frameworks ni build step.",
-      "githubUrl": "https://github.com/FrankUsqAbant/pagina-taller-maquetacion",
-      "liveUrl": "https://frankusqabant.github.io/pagina-taller-maquetacion/portafolio-cv/",
-      "language": "CSS",
-      "stars": 1,
-      "tags": [
-        "CSS"
-      ],
-      "updatedAt": "2026-11-16",
-      "createdAt": "2022-04-18"
     },
     {
       "name": "abanto.dev",
@@ -188,117 +243,75 @@
       "createdAt": "2026-09-29"
     },
     {
-      "name": "parallax",
-      "description": "Parallax — sitio con efecto de profundidad al hacer scroll",
-      "githubUrl": "https://github.com/FrankUsqAbant/parallax",
-      "liveUrl": "https://frankusqabant.github.io/parallax/",
-      "language": "CSS",
-      "stars": 2,
-      "tags": [
-        "CSS"
-      ],
-      "updatedAt": "2026-08-30",
-      "createdAt": "2022-07-15"
-    },
-    {
-      "name": "astro-sitio-web",
-      "description": "Astro — sitio web estático hecho con Astro",
-      "githubUrl": "https://github.com/FrankUsqAbant/astro-sitio-web",
-      "liveUrl": "https://frankusqabant.github.io/astro-sitio-web/",
-      "language": "Astro",
-      "stars": 1,
-      "tags": [
-        "Astro"
-      ],
-      "updatedAt": "2026-08-29",
-      "createdAt": "2025-11-22"
-    },
-    {
       "name": "vertice-moda",
-      "description": "⚡ VÉRTICE — Moda masculina contemporánea. Sitio web premium en tema oscuro con acentos cobre. HTML/CSS vanilla, sin dependencias.",
+      "description": "VÉRTICE Moda — sitio web editorial de sastrería masculina contemporánea en tema oscuro con HTML/CSS vanilla · Proyecto demo",
       "githubUrl": "https://github.com/FrankUsqAbant/vertice-moda",
       "liveUrl": "https://frankusqabant.github.io/vertice-moda/",
       "language": "HTML",
       "stars": 1,
       "tags": [
-        "HTML"
+        "Css3",
+        "Github-pages",
+        "Html5",
+        "Responsive-design",
+        "Ui-design"
       ],
       "updatedAt": "2026-08-29",
       "createdAt": "2026-07-30"
     },
     {
-      "name": "Proyecto-Library",
-      "description": "Biblioteca Digital — libros clásicos de dominio público para leer en línea",
-      "githubUrl": "https://github.com/FrankUsqAbant/Proyecto-Library",
-      "liveUrl": "https://frankusqabant.github.io/Proyecto-Library/",
-      "language": "TypeScript",
-      "stars": 0,
-      "tags": [
-        "TypeScript"
-      ],
-      "updatedAt": "2026-08-29",
-      "createdAt": "2026-07-22"
-    },
-    {
       "name": "aurea-dental",
-      "description": "🦷 Clínica dental premium — sitio web profesional. Diseño elegante, responsive, sin dependencias.",
+      "description": "Áurea Dental — sitio web corporativo para clínica odontológica con diseño responsive sin dependencias · Proyecto demo",
       "githubUrl": "https://github.com/FrankUsqAbant/aurea-dental",
       "liveUrl": "https://frankusqabant.github.io/aurea-dental/",
       "language": "HTML",
       "stars": 1,
       "tags": [
-        "HTML"
+        "Css3",
+        "Github-pages",
+        "Html5",
+        "Landing-page",
+        "Responsive-design"
       ],
       "updatedAt": "2026-08-29",
       "createdAt": "2026-07-22"
     },
     {
-      "name": "starter-project-eleventy",
-      "description": "Eleventy Starter — plantilla base para sitios estáticos con 11ty y Nunjucks",
-      "githubUrl": "https://github.com/FrankUsqAbant/starter-project-eleventy",
-      "liveUrl": "https://frankusqabant.github.io/starter-project-eleventy/",
-      "language": "Nunjucks",
-      "stars": 1,
-      "tags": [
-        "Nunjucks"
-      ],
-      "updatedAt": "2026-08-29",
-      "createdAt": "2024-08-22"
-    },
-    {
       "name": "PlatosYa",
-      "description": "PlatosYa — sistema de pedidos para restaurantes: carta y carrito para clientes y tablero Kanban en tiempo real para la cocina",
+      "description": "PlatosYa — sistema de pedidos para restaurantes con carta, carrito y tablero Kanban en tiempo real para cocina · Proyecto demo",
       "githubUrl": "https://github.com/FrankUsqAbant/PlatosYa",
       "liveUrl": "https://platos-ya.vercel.app",
       "language": "JavaScript",
       "stars": 1,
       "tags": [
-        "JavaScript"
+        "Javascript",
+        "Kanban",
+        "React",
+        "Restaurant",
+        "Vercel"
       ],
       "updatedAt": "2026-08-29",
       "createdAt": "2026-06-18"
     }
   ],
   "imagenes": {
-    "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
-    "LeerEsPensar": "https://raw.githubusercontent.com/FrankUsqAbant/LeerEsPensar/main/docs/hero.webp",
-    "FrankUsqAbant.github.io": "https://raw.githubusercontent.com/FrankUsqAbant/FrankUsqAbant.github.io/main/assets/og.jpg",
+    "Proyecto-Library": "https://raw.githubusercontent.com/FrankUsqAbant/Proyecto-Library/main/public/preview-zen-library.webp",
+    "astro-sitio-web": "https://raw.githubusercontent.com/FrankUsqAbant/astro-sitio-web/main/Readmee.png",
+    "starter-project-eleventy": "https://raw.githubusercontent.com/FrankUsqAbant/starter-project-eleventy/main/code/img/preview.webp",
+    "parallax": "https://raw.githubusercontent.com/FrankUsqAbant/parallax/master/img/preview.webp",
     "PokeAPI": "https://raw.githubusercontent.com/FrankUsqAbant/PokeAPI/main/img/preview.webp",
+    "pagina-taller-maquetacion": "https://raw.githubusercontent.com/FrankUsqAbant/pagina-taller-maquetacion/gh-pages/docs/hero.png",
+    "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
+    "FrankUsqAbant.github.io": "https://raw.githubusercontent.com/FrankUsqAbant/FrankUsqAbant.github.io/main/assets/og.jpg",
     "concepto-un-dia": "https://raw.githubusercontent.com/FrankUsqAbant/concepto-un-dia/main/docs/preview.webp",
     "jireh-pasteleria": "https://raw.githubusercontent.com/FrankUsqAbant/jireh-pasteleria/main/docs/preview.webp",
     "chavez-originals": "https://raw.githubusercontent.com/FrankUsqAbant/chavez-originals/main/docs/preview.webp",
     "hostal-aguilar": "https://raw.githubusercontent.com/FrankUsqAbant/hostal-aguilar/main/docs/preview.webp",
-    "document-student": "https://raw.githubusercontent.com/FrankUsqAbant/document-student/main/docs/preview.webp",
     "simple-yoga-elite": "https://raw.githubusercontent.com/FrankUsqAbant/simple-yoga-elite/main/docs/preview.webp",
-    "pagina-taller-maquetacion": "https://raw.githubusercontent.com/FrankUsqAbant/pagina-taller-maquetacion/gh-pages/docs/hero.png",
     "abanto.dev": "https://raw.githubusercontent.com/FrankUsqAbant/abanto.dev/main/docs/preview.webp",
     "kasa-nord": "https://raw.githubusercontent.com/FrankUsqAbant/kasa-nord/main/docs/hero.webp",
-    "parallax": "https://raw.githubusercontent.com/FrankUsqAbant/parallax/master/img/preview.webp",
-    "astro-sitio-web": "https://raw.githubusercontent.com/FrankUsqAbant/astro-sitio-web/main/Readmee.png",
     "vertice-moda": "https://raw.githubusercontent.com/FrankUsqAbant/vertice-moda/main/imagenes/readme/preview-vertice.webp",
-    "Proyecto-Library": "https://raw.githubusercontent.com/FrankUsqAbant/Proyecto-Library/main/public/preview-zen-library.webp",
     "aurea-dental": "https://raw.githubusercontent.com/FrankUsqAbant/aurea-dental/main/imagenes/preview-aurea-dental.webp",
-    "starter-project-eleventy": "https://raw.githubusercontent.com/FrankUsqAbant/starter-project-eleventy/main/code/img/preview.webp",
     "PlatosYa": "https://raw.githubusercontent.com/FrankUsqAbant/PlatosYa/main/frontend/public/images/Principal.webp"
   }
 }
