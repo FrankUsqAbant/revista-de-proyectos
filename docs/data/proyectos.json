@@ -1,6 +1,19 @@
 {
-  "actualizado": "2026-11-24",
+  "actualizado": "2026-11-29",
   "proyectos": [
+    {
+      "name": "abanto.dev",
+      "description": "Abanto.dev — sitio completo en React + TypeScript: servicios con demos, proyectos, sección «Aprende», agenda y paleta de comandos",
+      "githubUrl": "https://github.com/FrankUsqAbant/abanto.dev",
+      "liveUrl": "https://abanto.pages.dev",
+      "language": "TypeScript",
+      "stars": 0,
+      "tags": [
+        "Portfolio"
+      ],
+      "updatedAt": "2026-11-29",
+      "createdAt": "2026-11-12"
+    },
     {
       "name": "Proyecto-Library",
       "description": "Read is to Think — biblioteca digital de clásicos de dominio público con Next.js, TypeScript y Tailwind CSS · Proyecto de práctica",
@@ -217,19 +230,6 @@
       "createdAt": "2026-03-13"
     },
     {
-      "name": "abanto.dev",
-      "description": "Abanto.dev — sitio completo en React + TypeScript: servicios con demos, proyectos, sección «Aprende», agenda y paleta de comandos",
-      "githubUrl": "https://github.com/FrankUsqAbant/abanto.dev",
-      "liveUrl": "https://abanto.pages.dev",
-      "language": "TypeScript",
-      "stars": 0,
-      "tags": [
-        "Portfolio"
-      ],
-      "updatedAt": "2026-11-13",
-      "createdAt": "2026-11-12"
-    },
-    {
       "name": "kasa-nord",
       "description": "Kasa Nord — landing de inmobiliaria de lujo en Lima. HTML/CSS/JS planos, sin build.",
       "githubUrl": "https://github.com/FrankUsqAbant/kasa-nord",
@@ -295,6 +295,7 @@
     }
   ],
   "imagenes": {
+    "abanto.dev": "https://raw.githubusercontent.com/FrankUsqAbant/abanto.dev/main/docs/preview.webp",
     "Proyecto-Library": "https://raw.githubusercontent.com/FrankUsqAbant/Proyecto-Library/main/public/preview-zen-library.webp",
     "astro-sitio-web": "https://raw.githubusercontent.com/FrankUsqAbant/astro-sitio-web/main/Readmee.png",
     "starter-project-eleventy": "https://raw.githubusercontent.com/FrankUsqAbant/starter-project-eleventy/main/code/img/preview.webp",
@@ -308,7 +309,6 @@
     "chavez-originals": "https://raw.githubusercontent.com/FrankUsqAbant/chavez-originals/main/docs/preview.webp",
     "hostal-aguilar": "https://raw.githubusercontent.com/FrankUsqAbant/hostal-aguilar/main/docs/preview.webp",
     "simple-yoga-elite": "https://raw.githubusercontent.com/FrankUsqAbant/simple-yoga-elite/main/docs/preview.webp",
-    "abanto.dev": "https://raw.githubusercontent.com/FrankUsqAbant/abanto.dev/main/docs/preview.webp",
     "kasa-nord": "https://raw.githubusercontent.com/FrankUsqAbant/kasa-nord/main/docs/hero.webp",
     "vertice-moda": "https://raw.githubusercontent.com/FrankUsqAbant/vertice-moda/main/imagenes/readme/preview-vertice.webp",
     "aurea-dental": "https://raw.githubusercontent.com/FrankUsqAbant/aurea-dental/main/imagenes/preview-aurea-dental.webp",
