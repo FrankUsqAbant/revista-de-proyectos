@@ -2,6 +2,21 @@
   "actualizado": "2026-11-30",
   "proyectos": [
     {
+      "name": "frank-abanto",
+      "description": "Frank Abanto — portafolio de un solo archivo: titular bordado con canvas y WebGL, y proyectos leídos de GitHub",
+      "githubUrl": "https://github.com/FrankUsqAbant/frank-abanto",
+      "liveUrl": "https://frank-abanto.pages.dev",
+      "language": "HTML",
+      "stars": 1,
+      "tags": [
+        "Cloudflare-pages",
+        "Html5",
+        "Webgl"
+      ],
+      "updatedAt": "2026-11-30",
+      "createdAt": "2026-11-15"
+    },
+    {
       "name": "FrankUsqAbant.github.io",
       "description": "Tarjeta Digital Terminal — tarjeta personal con redes, código QR y descarga de contacto vCard sin frameworks (43 KB)",
       "githubUrl": "https://github.com/FrankUsqAbant/FrankUsqAbant.github.io",
@@ -132,21 +147,6 @@
       ],
       "updatedAt": "2026-11-24",
       "createdAt": "2022-04-18"
-    },
-    {
-      "name": "frank-abanto",
-      "description": "Frank Abanto — portafolio de un solo archivo: titular bordado con canvas y WebGL, y proyectos leídos de GitHub",
-      "githubUrl": "https://github.com/FrankUsqAbant/frank-abanto",
-      "liveUrl": "https://frank-abanto.pages.dev",
-      "language": "HTML",
-      "stars": 1,
-      "tags": [
-        "Cloudflare-pages",
-        "Html5",
-        "Webgl"
-      ],
-      "updatedAt": "2026-11-24",
-      "createdAt": "2026-11-15"
     },
     {
       "name": "concepto-un-dia",
@@ -295,6 +295,7 @@
     }
   ],
   "imagenes": {
+    "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
     "FrankUsqAbant.github.io": "https://raw.githubusercontent.com/FrankUsqAbant/FrankUsqAbant.github.io/main/assets/og.jpg",
     "abanto.dev": "https://raw.githubusercontent.com/FrankUsqAbant/abanto.dev/main/docs/preview.webp",
     "Proyecto-Library": "https://raw.githubusercontent.com/FrankUsqAbant/Proyecto-Library/main/public/preview-zen-library.webp",
@@ -303,7 +304,6 @@
     "parallax": "https://raw.githubusercontent.com/FrankUsqAbant/parallax/master/img/preview.webp",
     "PokeAPI": "https://raw.githubusercontent.com/FrankUsqAbant/PokeAPI/main/img/preview.webp",
     "pagina-taller-maquetacion": "https://raw.githubusercontent.com/FrankUsqAbant/pagina-taller-maquetacion/gh-pages/docs/hero.png",
-    "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
     "concepto-un-dia": "https://raw.githubusercontent.com/FrankUsqAbant/concepto-un-dia/main/docs/preview.webp",
     "jireh-pasteleria": "https://raw.githubusercontent.com/FrankUsqAbant/jireh-pasteleria/main/docs/preview.webp",
     "chavez-originals": "https://raw.githubusercontent.com/FrankUsqAbant/chavez-originals/main/docs/preview.webp",
