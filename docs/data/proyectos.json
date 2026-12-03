@@ -1,6 +1,83 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-03",
   "proyectos": [
+    {
+      "name": "artesano-barra-cevichera",
+      "description": "Demo de diseño de Artesano Barra Cevichera (Cajamarca) por abanto.dev. No es el sitio oficial del negocio.",
+      "githubUrl": "https://github.com/FrankUsqAbant/artesano-barra-cevichera",
+      "liveUrl": "https://frankusqabant.github.io/artesano-barra-cevichera/",
+      "language": "TypeScript",
+      "stars": 0,
+      "tags": [
+        "Cajamarca",
+        "Demo",
+        "Github-pages",
+        "React",
+        "Vite"
+      ],
+      "updatedAt": "2026-12-03",
+      "createdAt": "2026-12-03"
+    },
+    {
+      "name": "cascanuez",
+      "description": "Demo de diseño de Cascanuez (Cajamarca) por abanto.dev. No es el sitio oficial del negocio.",
+      "githubUrl": "https://github.com/FrankUsqAbant/cascanuez",
+      "liveUrl": "https://frankusqabant.github.io/cascanuez/",
+      "language": "TypeScript",
+      "stars": 0,
+      "tags": [
+        "Cajamarca",
+        "Demo",
+        "Github-pages",
+        "React",
+        "Vite"
+      ],
+      "updatedAt": "2026-12-03",
+      "createdAt": "2026-12-03"
+    },
+    {
+      "name": "shekinah-shawarma",
+      "description": "Demo de diseño de Shekináh Shawarma (Cajamarca) por abanto.dev. No es el sitio oficial del negocio.",
+      "githubUrl": "https://github.com/FrankUsqAbant/shekinah-shawarma",
+      "liveUrl": "https://frankusqabant.github.io/shekinah-shawarma/",
+      "language": "TypeScript",
+      "stars": 0,
+      "tags": [
+        "Cajamarca",
+        "Demo",
+        "Github-pages",
+        "React",
+        "Vite"
+      ],
+      "updatedAt": "2026-12-03",
+      "createdAt": "2026-12-03"
+    },
+    {
+      "name": "lomos-libres",
+      "description": "Demo de diseño de Lomos Libres (Cajamarca) por abanto.dev. No es el sitio oficial del negocio.",
+      "githubUrl": "https://github.com/FrankUsqAbant/lomos-libres",
+      "liveUrl": "https://frankusqabant.github.io/lomos-libres/",
+      "language": "TypeScript",
+      "stars": 0,
+      "tags": [
+        "TypeScript"
+      ],
+      "updatedAt": "2026-12-03",
+      "createdAt": "2026-12-03"
+    },
+    {
+      "name": "konoha-ramen-sushi",
+      "description": "Demo de diseño por abanto.dev · Konoha Ramen & Sushi (Cajamarca). No es el sitio oficial.",
+      "githubUrl": "https://github.com/FrankUsqAbant/konoha-ramen-sushi",
+      "liveUrl": "https://frankusqabant.github.io/konoha-ramen-sushi/",
+      "language": "TypeScript",
+      "stars": 0,
+      "tags": [
+        "TypeScript"
+      ],
+      "updatedAt": "2026-12-03",
+      "createdAt": "2026-12-03"
+    },
     {
       "name": "frank-abanto",
       "description": "Frank Abanto — portafolio de un solo archivo: titular bordado con canvas y WebGL, y proyectos leídos de GitHub",
@@ -295,6 +372,11 @@
     }
   ],
   "imagenes": {
+    "artesano-barra-cevichera": "https://raw.githubusercontent.com/FrankUsqAbant/artesano-barra-cevichera/main/assets/readme/hero.webp",
+    "cascanuez": "https://raw.githubusercontent.com/FrankUsqAbant/cascanuez/main/assets/readme/hero.webp",
+    "shekinah-shawarma": "https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/main/assets/readme/hero.webp",
+    "lomos-libres": "https://raw.githubusercontent.com/FrankUsqAbant/lomos-libres/main/assets/readme/hero.webp",
+    "konoha-ramen-sushi": "https://raw.githubusercontent.com/FrankUsqAbant/konoha-ramen-sushi/main/assets/readme/hero.webp",
     "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
     "FrankUsqAbant.github.io": "https://raw.githubusercontent.com/FrankUsqAbant/FrankUsqAbant.github.io/main/assets/og.jpg",
     "abanto.dev": "https://raw.githubusercontent.com/FrankUsqAbant/abanto.dev/main/docs/preview.webp",
