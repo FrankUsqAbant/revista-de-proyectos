@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-07",
   "proyectos": [
     {
       "name": "cascanuez",
@@ -7,7 +7,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/cascanuez",
       "liveUrl": "https://frankusqabant.github.io/cascanuez/",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "tags": [
         "Cajamarca",
         "Demo",
@@ -24,7 +24,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/lomos-libres",
       "liveUrl": "https://frankusqabant.github.io/lomos-libres/",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "tags": [
         "TypeScript"
       ],
@@ -37,7 +37,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/artesano-barra-cevichera",
       "liveUrl": "https://frankusqabant.github.io/artesano-barra-cevichera/",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "tags": [
         "Cajamarca",
         "Demo",
@@ -54,7 +54,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/konoha-ramen-sushi",
       "liveUrl": "https://frankusqabant.github.io/konoha-ramen-sushi/",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "tags": [
         "TypeScript"
       ],
@@ -67,7 +67,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/shekinah-shawarma",
       "liveUrl": "https://frankusqabant.github.io/shekinah-shawarma/",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "tags": [
         "Cajamarca",
         "Demo",
@@ -84,7 +84,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/frank-abanto",
       "liveUrl": "https://frank-abanto.pages.dev",
       "language": "HTML",
-      "stars": 1,
+      "stars": 2,
       "tags": [
         "Cloudflare-pages",
         "Html5",
@@ -99,7 +99,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/FrankUsqAbant.github.io",
       "liveUrl": "https://frankusqabant.github.io/",
       "language": "HTML",
-      "stars": 1,
+      "stars": 2,
       "tags": [
         "Css3",
         "Github-pages",
@@ -116,7 +116,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/abanto.dev",
       "liveUrl": "https://abanto.pages.dev",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "tags": [
         "Portfolio"
       ],
@@ -129,7 +129,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/Proyecto-Library",
       "liveUrl": "https://frankusqabant.github.io/Proyecto-Library/",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "tags": [
         "Github-pages",
         "Nextjs",
@@ -146,7 +146,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/astro-sitio-web",
       "liveUrl": "https://frankusqabant.github.io/astro-sitio-web/",
       "language": "Astro",
-      "stars": 1,
+      "stars": 2,
       "tags": [
         "Astro",
         "Github-pages",
@@ -163,7 +163,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/starter-project-eleventy",
       "liveUrl": "https://frankusqabant.github.io/starter-project-eleventy/",
       "language": "Nunjucks",
-      "stars": 1,
+      "stars": 2,
       "tags": [
         "11ty",
         "Eleventy",
@@ -180,7 +180,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/parallax",
       "liveUrl": "https://frankusqabant.github.io/parallax/",
       "language": "CSS",
-      "stars": 2,
+      "stars": 3,
       "tags": [
         "Css3",
         "Html5",
@@ -197,7 +197,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/PokeAPI",
       "liveUrl": "https://frankusqabant.github.io/PokeAPI/",
       "language": "CSS",
-      "stars": 0,
+      "stars": 1,
       "tags": [
         "Css3",
         "Github-pages",
@@ -214,7 +214,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/pagina-taller-maquetacion",
       "liveUrl": "https://frankusqabant.github.io/pagina-taller-maquetacion/portafolio-cv/",
       "language": "CSS",
-      "stars": 1,
+      "stars": 2,
       "tags": [
         "Css3",
         "Github-pages",
@@ -231,7 +231,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/concepto-un-dia",
       "liveUrl": "https://concepto-un-dia.pages.dev",
       "language": "HTML",
-      "stars": 1,
+      "stars": 2,
       "tags": [
         "Portfolio"
       ],
@@ -244,7 +244,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/jireh-pasteleria",
       "liveUrl": "https://jireh-pasteleria.pages.dev",
       "language": "TypeScript",
-      "stars": 1,
+      "stars": 2,
       "tags": [
         "Cloudflare-pages",
         "Featured",
@@ -261,7 +261,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/chavez-originals",
       "liveUrl": "https://chavez-originals.pages.dev",
       "language": "TypeScript",
-      "stars": 1,
+      "stars": 2,
       "tags": [
         "Cloudflare-pages",
         "Featured",
@@ -278,7 +278,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/hostal-aguilar",
       "liveUrl": "https://hostal-aguilar.pages.dev",
       "language": "TypeScript",
-      "stars": 1,
+      "stars": 2,
       "tags": [
         "Cloudflare-pages",
         "Featured",
@@ -295,7 +295,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/simple-yoga-elite",
       "liveUrl": "https://frankusqabant.github.io/simple-yoga-elite/",
       "language": "JavaScript",
-      "stars": 1,
+      "stars": 2,
       "tags": [
         "Github-pages",
         "Javascript",
@@ -312,7 +312,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/kasa-nord",
       "liveUrl": "https://frankusqabant.github.io/kasa-nord/",
       "language": "CSS",
-      "stars": 0,
+      "stars": 1,
       "tags": [
         "Portfolio"
       ],
@@ -325,7 +325,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/vertice-moda",
       "liveUrl": "https://frankusqabant.github.io/vertice-moda/",
       "language": "HTML",
-      "stars": 1,
+      "stars": 2,
       "tags": [
         "Css3",
         "Github-pages",
@@ -342,7 +342,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/aurea-dental",
       "liveUrl": "https://frankusqabant.github.io/aurea-dental/",
       "language": "HTML",
-      "stars": 1,
+      "stars": 2,
       "tags": [
         "Css3",
         "Github-pages",
@@ -359,7 +359,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/PlatosYa",
       "liveUrl": "https://platos-ya.vercel.app",
       "language": "JavaScript",
-      "stars": 1,
+      "stars": 2,
       "tags": [
         "Javascript",
         "Kanban",
