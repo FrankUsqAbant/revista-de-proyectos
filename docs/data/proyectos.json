@@ -1,6 +1,21 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-11",
   "proyectos": [
+    {
+      "name": "frank-abanto",
+      "description": "Frank Abanto — portafolio de un solo archivo: titular bordado con canvas y WebGL, y proyectos leídos de GitHub",
+      "githubUrl": "https://github.com/FrankUsqAbant/frank-abanto",
+      "liveUrl": "https://frank-abanto.pages.dev",
+      "language": "HTML",
+      "stars": 2,
+      "tags": [
+        "Cloudflare-pages",
+        "Html5",
+        "Webgl"
+      ],
+      "updatedAt": "2026-12-11",
+      "createdAt": "2026-11-15"
+    },
     {
       "name": "cascanuez",
       "description": "Demo de diseño de Cascanuez (Cajamarca) por abanto.dev. No es el sitio oficial del negocio.",
@@ -77,21 +92,6 @@
       ],
       "updatedAt": "2026-12-04",
       "createdAt": "2026-12-03"
-    },
-    {
-      "name": "frank-abanto",
-      "description": "Frank Abanto — portafolio de un solo archivo: titular bordado con canvas y WebGL, y proyectos leídos de GitHub",
-      "githubUrl": "https://github.com/FrankUsqAbant/frank-abanto",
-      "liveUrl": "https://frank-abanto.pages.dev",
-      "language": "HTML",
-      "stars": 2,
-      "tags": [
-        "Cloudflare-pages",
-        "Html5",
-        "Webgl"
-      ],
-      "updatedAt": "2026-12-01",
-      "createdAt": "2026-11-15"
     },
     {
       "name": "FrankUsqAbant.github.io",
@@ -372,12 +372,12 @@
     }
   ],
   "imagenes": {
+    "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
     "cascanuez": "https://raw.githubusercontent.com/FrankUsqAbant/cascanuez/main/assets/readme/hero.webp",
     "lomos-libres": "https://raw.githubusercontent.com/FrankUsqAbant/lomos-libres/main/assets/readme/hero.webp",
     "artesano-barra-cevichera": "https://raw.githubusercontent.com/FrankUsqAbant/artesano-barra-cevichera/main/assets/readme/hero.webp",
     "konoha-ramen-sushi": "https://raw.githubusercontent.com/FrankUsqAbant/konoha-ramen-sushi/main/assets/readme/hero.webp",
     "shekinah-shawarma": "https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/main/assets/readme/hero.webp",
-    "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
     "FrankUsqAbant.github.io": "https://raw.githubusercontent.com/FrankUsqAbant/FrankUsqAbant.github.io/main/assets/og.jpg",
     "abanto.dev": "https://raw.githubusercontent.com/FrankUsqAbant/abanto.dev/main/docs/preview.webp",
     "Proyecto-Library": "https://raw.githubusercontent.com/FrankUsqAbant/Proyecto-Library/main/public/preview-zen-library.webp",
