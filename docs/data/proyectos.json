@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-12",
   "proyectos": [
     {
       "name": "frank-abanto",
@@ -13,12 +13,12 @@
         "Html5",
         "Webgl"
       ],
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-12",
       "createdAt": "2026-11-15"
     },
     {
       "name": "cascanuez",
-      "description": "Demo de diseño de Cascanuez (Cajamarca) por abanto.dev. No es el sitio oficial del negocio.",
+      "description": "Cascanuez — Muestra de diseño para un café y salón de té de Cajamarca: su carta, su ambiente y cómo llegar, en una página que abre el apetito. No es el sitio oficial.",
       "githubUrl": "https://github.com/FrankUsqAbant/cascanuez",
       "liveUrl": "https://frankusqabant.github.io/cascanuez/",
       "language": "TypeScript",
@@ -27,8 +27,8 @@
         "Cajamarca",
         "Demo",
         "Github-pages",
-        "React",
-        "Vite"
+        "Portfolio",
+        "React"
       ],
       "updatedAt": "2026-12-04",
       "createdAt": "2026-12-03"
@@ -48,7 +48,7 @@
     },
     {
       "name": "artesano-barra-cevichera",
-      "description": "Demo de diseño de Artesano Barra Cevichera (Cajamarca) por abanto.dev. No es el sitio oficial del negocio.",
+      "description": "Artesano — Muestra de diseño para una cevichería de Cajamarca: la carta del mediodía clara y la dirección a un toque. No es el sitio oficial.",
       "githubUrl": "https://github.com/FrankUsqAbant/artesano-barra-cevichera",
       "liveUrl": "https://frankusqabant.github.io/artesano-barra-cevichera/",
       "language": "TypeScript",
@@ -57,8 +57,8 @@
         "Cajamarca",
         "Demo",
         "Github-pages",
-        "React",
-        "Vite"
+        "Portfolio",
+        "React"
       ],
       "updatedAt": "2026-12-04",
       "createdAt": "2026-12-03"
@@ -78,7 +78,7 @@
     },
     {
       "name": "shekinah-shawarma",
-      "description": "Demo de diseño de Shekináh Shawarma (Cajamarca) por abanto.dev. No es el sitio oficial del negocio.",
+      "description": "Shekináh Shawarma — Muestra de diseño para un local de shawarmas en Cajamarca: su carta con todo el sabor y cómo encontrarlos. No es el sitio oficial.",
       "githubUrl": "https://github.com/FrankUsqAbant/shekinah-shawarma",
       "liveUrl": "https://frankusqabant.github.io/shekinah-shawarma/",
       "language": "TypeScript",
@@ -87,8 +87,8 @@
         "Cajamarca",
         "Demo",
         "Github-pages",
-        "React",
-        "Vite"
+        "Portfolio",
+        "React"
       ],
       "updatedAt": "2026-12-04",
       "createdAt": "2026-12-03"
@@ -227,7 +227,7 @@
     },
     {
       "name": "concepto-un-dia",
-      "description": "Concepto Un día — cielo WebGL interactivo: arrastra el sol y cambia el momento del día",
+      "description": "Concepto Un día — Experiencia interactiva: arrastra el sol y la página pasa de la mañana a la noche. Para marcas que quieren que las recuerden.",
       "githubUrl": "https://github.com/FrankUsqAbant/concepto-un-dia",
       "liveUrl": "https://concepto-un-dia.pages.dev",
       "language": "HTML",
@@ -240,7 +240,7 @@
     },
     {
       "name": "jireh-pasteleria",
-      "description": "JIRÉH Panadería y Pastelería (Cajamarca): catálogo de tortas, 'Arma tu torta' en vivo y pedidos por WhatsApp",
+      "description": "JIRÉH Panadería y Pastelería — El cliente arma su torta en vivo, ve cómo queda y la pide por WhatsApp. Menos llamadas y pedidos más claros.",
       "githubUrl": "https://github.com/FrankUsqAbant/jireh-pasteleria",
       "liveUrl": "https://jireh-pasteleria.pages.dev",
       "language": "TypeScript",
@@ -257,7 +257,7 @@
     },
     {
       "name": "chavez-originals",
-      "description": "Chavez Originals (Cajamarca): tienda de calzado con vitrina interactiva, catálogo administrable con Supabase y pedidos por WhatsApp",
+      "description": "Chavez Originals — Tienda de calzado con vitrina interactiva: el dueño sube sus modelos en minutos y los clientes piden por WhatsApp.",
       "githubUrl": "https://github.com/FrankUsqAbant/chavez-originals",
       "liveUrl": "https://chavez-originals.pages.dev",
       "language": "TypeScript",
@@ -274,7 +274,7 @@
     },
     {
       "name": "hostal-aguilar",
-      "description": "Hostal Aguilar (Cajamarca): web con concepto 'la luz encendida', reservas por WhatsApp y panel con Supabase",
+      "description": "Hostal Aguilar — Web para un hostal de Cajamarca: el viajero ve las habitaciones, reserva por WhatsApp y el dueño lo administra todo desde su panel.",
       "githubUrl": "https://github.com/FrankUsqAbant/hostal-aguilar",
       "liveUrl": "https://hostal-aguilar.pages.dev",
       "language": "TypeScript",
@@ -291,7 +291,7 @@
     },
     {
       "name": "simple-yoga-elite",
-      "description": "Santuario de Yoga Elite — web boutique de bienestar con estética serena construida en React · Proyecto demo",
+      "description": "Simple Yoga Elite — Web para un estudio de yoga boutique: transmite calma desde la primera pantalla e invita a reservar una sesión.",
       "githubUrl": "https://github.com/FrankUsqAbant/simple-yoga-elite",
       "liveUrl": "https://frankusqabant.github.io/simple-yoga-elite/",
       "language": "JavaScript",
@@ -300,15 +300,15 @@
         "Github-pages",
         "Javascript",
         "Luxury-ui",
-        "React",
-        "Wellness"
+        "Portfolio",
+        "React"
       ],
       "updatedAt": "2026-11-17",
       "createdAt": "2026-03-13"
     },
     {
       "name": "kasa-nord",
-      "description": "Kasa Nord — landing de inmobiliaria de lujo en Lima. HTML/CSS/JS planos, sin build.",
+      "description": "Kasa Nord — Página para una inmobiliaria de lujo en Lima: presenta cada propiedad con calma y lleva al cliente a pedir su visita.",
       "githubUrl": "https://github.com/FrankUsqAbant/kasa-nord",
       "liveUrl": "https://frankusqabant.github.io/kasa-nord/",
       "language": "CSS",
@@ -321,7 +321,7 @@
     },
     {
       "name": "vertice-moda",
-      "description": "VÉRTICE Moda — sitio web editorial de sastrería masculina contemporánea en tema oscuro con HTML/CSS vanilla · Proyecto demo",
+      "description": "VÉRTICE Moda — Tienda de sastrería masculina con probador digital: el cliente combina prendas en vivo y paga con Yape QR.",
       "githubUrl": "https://github.com/FrankUsqAbant/vertice-moda",
       "liveUrl": "https://frankusqabant.github.io/vertice-moda/",
       "language": "HTML",
@@ -330,15 +330,15 @@
         "Css3",
         "Github-pages",
         "Html5",
-        "Responsive-design",
-        "Ui-design"
+        "Portfolio",
+        "Responsive-design"
       ],
       "updatedAt": "2026-08-29",
       "createdAt": "2026-07-30"
     },
     {
       "name": "aurea-dental",
-      "description": "Áurea Dental — sitio web corporativo para clínica odontológica con diseño responsive sin dependencias · Proyecto demo",
+      "description": "Áurea Dental — Web para una clínica dental: genera confianza con sus especialistas, tratamientos claros y una forma simple de pedir cita.",
       "githubUrl": "https://github.com/FrankUsqAbant/aurea-dental",
       "liveUrl": "https://frankusqabant.github.io/aurea-dental/",
       "language": "HTML",
@@ -348,14 +348,14 @@
         "Github-pages",
         "Html5",
         "Landing-page",
-        "Responsive-design"
+        "Portfolio"
       ],
       "updatedAt": "2026-08-29",
       "createdAt": "2026-07-22"
     },
     {
       "name": "PlatosYa",
-      "description": "PlatosYa — sistema de pedidos para restaurantes con carta, carrito y tablero Kanban en tiempo real para cocina · Proyecto demo",
+      "description": "PlatosYa — Pedidos para restaurantes: el cliente arma su pedido desde la carta y la cocina lo ve al instante en un tablero.",
       "githubUrl": "https://github.com/FrankUsqAbant/PlatosYa",
       "liveUrl": "https://platos-ya.vercel.app",
       "language": "JavaScript",
@@ -363,9 +363,9 @@
       "tags": [
         "Javascript",
         "Kanban",
+        "Portfolio",
         "React",
-        "Restaurant",
-        "Vercel"
+        "Restaurant"
       ],
       "updatedAt": "2026-08-29",
       "createdAt": "2026-06-18"
