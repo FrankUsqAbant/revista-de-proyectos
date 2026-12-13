@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-13",
   "proyectos": [
     {
       "name": "frank-abanto",
@@ -7,13 +7,13 @@
       "githubUrl": "https://github.com/FrankUsqAbant/frank-abanto",
       "liveUrl": "https://frank-abanto.pages.dev",
       "language": "HTML",
-      "stars": 2,
+      "stars": 3,
       "tags": [
         "Cloudflare-pages",
         "Html5",
         "Webgl"
       ],
-      "updatedAt": "2026-12-12",
+      "updatedAt": "2026-12-13",
       "createdAt": "2026-11-15"
     },
     {
