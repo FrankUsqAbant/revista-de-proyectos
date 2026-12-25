@@ -2,6 +2,83 @@
   "actualizado": "2026-12-25",
   "proyectos": [
     {
+      "name": "kasa-nord",
+      "description": "Kasa Nord — Página para una inmobiliaria de lujo en Lima: presenta cada propiedad con calma y lleva al cliente a pedir su visita.",
+      "githubUrl": "https://github.com/FrankUsqAbant/kasa-nord",
+      "liveUrl": "https://frankusqabant.github.io/kasa-nord/",
+      "language": "CSS",
+      "stars": 1,
+      "tags": [
+        "Portfolio"
+      ],
+      "updatedAt": "2026-12-25",
+      "createdAt": "2026-09-29"
+    },
+    {
+      "name": "concepto-un-dia",
+      "description": "Concepto Un día — Experiencia interactiva: arrastra el sol y la página pasa de la mañana a la noche. Para marcas que quieren que las recuerden.",
+      "githubUrl": "https://github.com/FrankUsqAbant/concepto-un-dia",
+      "liveUrl": "https://concepto-un-dia.pages.dev",
+      "language": "HTML",
+      "stars": 2,
+      "tags": [
+        "Portfolio"
+      ],
+      "updatedAt": "2026-12-25",
+      "createdAt": "2026-11-15"
+    },
+    {
+      "name": "hostal-aguilar",
+      "description": "Hostal Aguilar — Web para un hostal de Cajamarca: el viajero ve las habitaciones, reserva por WhatsApp y el dueño lo administra todo desde su panel.",
+      "githubUrl": "https://github.com/FrankUsqAbant/hostal-aguilar",
+      "liveUrl": "https://hostal-aguilar.pages.dev",
+      "language": "TypeScript",
+      "stars": 2,
+      "tags": [
+        "Cloudflare-pages",
+        "Featured",
+        "Portfolio",
+        "React",
+        "Supabase"
+      ],
+      "updatedAt": "2026-12-25",
+      "createdAt": "2026-11-08"
+    },
+    {
+      "name": "chavez-originals",
+      "description": "Clavez Originals — Tienda de calzado con vitrina interactiva: el dueño sube sus modelos en minutos y los clientes piden por WhatsApp.",
+      "githubUrl": "https://github.com/FrankUsqAbant/chavez-originals",
+      "liveUrl": "https://chavez-originals.pages.dev",
+      "language": "TypeScript",
+      "stars": 2,
+      "tags": [
+        "Cloudflare-pages",
+        "Featured",
+        "Portfolio",
+        "React",
+        "Supabase"
+      ],
+      "updatedAt": "2026-12-25",
+      "createdAt": "2026-11-06"
+    },
+    {
+      "name": "jireh-pasteleria",
+      "description": "JIRÉH Panadería y Pastelería — El cliente elige su torta, ve el precio al instante y la pide por WhatsApp. Menos llamadas y pedidos más claros.",
+      "githubUrl": "https://github.com/FrankUsqAbant/jireh-pasteleria",
+      "liveUrl": "https://jireh-pasteleria.pages.dev",
+      "language": "TypeScript",
+      "stars": 2,
+      "tags": [
+        "Cloudflare-pages",
+        "Featured",
+        "Portfolio",
+        "React",
+        "Supabase"
+      ],
+      "updatedAt": "2026-12-25",
+      "createdAt": "2026-11-07"
+    },
+    {
       "name": "frank-abanto",
       "description": "Frank Abanto — portafolio de un solo archivo: titular bordado con canvas y WebGL, y proyectos leídos de GitHub",
       "githubUrl": "https://github.com/FrankUsqAbant/frank-abanto",
@@ -141,23 +218,6 @@
       "createdAt": "2026-07-22"
     },
     {
-      "name": "astro-sitio-web",
-      "description": "Hogwarts Legacy Fan Site — sitio estático rápido construido con Astro y componentes React · Proyecto de práctica",
-      "githubUrl": "https://github.com/FrankUsqAbant/astro-sitio-web",
-      "liveUrl": "https://frankusqabant.github.io/astro-sitio-web/",
-      "language": "Astro",
-      "stars": 2,
-      "tags": [
-        "Astro",
-        "Github-pages",
-        "React",
-        "Static-site",
-        "Typescript"
-      ],
-      "updatedAt": "2026-11-24",
-      "createdAt": "2025-11-22"
-    },
-    {
       "name": "starter-project-eleventy",
       "description": "Eleventy Starter — plantilla base para sitios estáticos rápidos con 11ty, Markdown, Nunjucks y modo oscuro · Proyecto de práctica",
       "githubUrl": "https://github.com/FrankUsqAbant/starter-project-eleventy",
@@ -173,6 +233,23 @@
       ],
       "updatedAt": "2026-11-24",
       "createdAt": "2024-08-22"
+    },
+    {
+      "name": "astro-sitio-web",
+      "description": "Hogwarts Legacy Fan Site — sitio estático rápido construido con Astro y componentes React · Proyecto de práctica",
+      "githubUrl": "https://github.com/FrankUsqAbant/astro-sitio-web",
+      "liveUrl": "https://frankusqabant.github.io/astro-sitio-web/",
+      "language": "Astro",
+      "stars": 2,
+      "tags": [
+        "Astro",
+        "Github-pages",
+        "React",
+        "Static-site",
+        "Typescript"
+      ],
+      "updatedAt": "2026-11-24",
+      "createdAt": "2025-11-22"
     },
     {
       "name": "parallax",
@@ -226,70 +303,6 @@
       "createdAt": "2022-04-18"
     },
     {
-      "name": "concepto-un-dia",
-      "description": "Concepto Un día — Experiencia interactiva: arrastra el sol y la página pasa de la mañana a la noche. Para marcas que quieren que las recuerden.",
-      "githubUrl": "https://github.com/FrankUsqAbant/concepto-un-dia",
-      "liveUrl": "https://concepto-un-dia.pages.dev",
-      "language": "HTML",
-      "stars": 2,
-      "tags": [
-        "Portfolio"
-      ],
-      "updatedAt": "2026-11-18",
-      "createdAt": "2026-11-15"
-    },
-    {
-      "name": "jireh-pasteleria",
-      "description": "JIRÉH Panadería y Pastelería — El cliente arma su torta en vivo, ve cómo queda y la pide por WhatsApp. Menos llamadas y pedidos más claros.",
-      "githubUrl": "https://github.com/FrankUsqAbant/jireh-pasteleria",
-      "liveUrl": "https://jireh-pasteleria.pages.dev",
-      "language": "TypeScript",
-      "stars": 2,
-      "tags": [
-        "Cloudflare-pages",
-        "Featured",
-        "Portfolio",
-        "React",
-        "Supabase"
-      ],
-      "updatedAt": "2026-11-17",
-      "createdAt": "2026-11-07"
-    },
-    {
-      "name": "chavez-originals",
-      "description": "Chavez Originals — Tienda de calzado con vitrina interactiva: el dueño sube sus modelos en minutos y los clientes piden por WhatsApp.",
-      "githubUrl": "https://github.com/FrankUsqAbant/chavez-originals",
-      "liveUrl": "https://chavez-originals.pages.dev",
-      "language": "TypeScript",
-      "stars": 2,
-      "tags": [
-        "Cloudflare-pages",
-        "Featured",
-        "Portfolio",
-        "React",
-        "Supabase"
-      ],
-      "updatedAt": "2026-11-17",
-      "createdAt": "2026-11-06"
-    },
-    {
-      "name": "hostal-aguilar",
-      "description": "Hostal Aguilar — Web para un hostal de Cajamarca: el viajero ve las habitaciones, reserva por WhatsApp y el dueño lo administra todo desde su panel.",
-      "githubUrl": "https://github.com/FrankUsqAbant/hostal-aguilar",
-      "liveUrl": "https://hostal-aguilar.pages.dev",
-      "language": "TypeScript",
-      "stars": 2,
-      "tags": [
-        "Cloudflare-pages",
-        "Featured",
-        "Portfolio",
-        "React",
-        "Supabase"
-      ],
-      "updatedAt": "2026-11-17",
-      "createdAt": "2026-11-08"
-    },
-    {
       "name": "simple-yoga-elite",
       "description": "Simple Yoga Elite — Web para un estudio de yoga boutique: transmite calma desde la primera pantalla e invita a reservar una sesión.",
       "githubUrl": "https://github.com/FrankUsqAbant/simple-yoga-elite",
@@ -305,19 +318,6 @@
       ],
       "updatedAt": "2026-11-17",
       "createdAt": "2026-03-13"
-    },
-    {
-      "name": "kasa-nord",
-      "description": "Kasa Nord — Página para una inmobiliaria de lujo en Lima: presenta cada propiedad con calma y lleva al cliente a pedir su visita.",
-      "githubUrl": "https://github.com/FrankUsqAbant/kasa-nord",
-      "liveUrl": "https://frankusqabant.github.io/kasa-nord/",
-      "language": "CSS",
-      "stars": 1,
-      "tags": [
-        "Portfolio"
-      ],
-      "updatedAt": "2026-09-29",
-      "createdAt": "2026-09-29"
     },
     {
       "name": "vertice-moda",
@@ -372,6 +372,11 @@
     }
   ],
   "imagenes": {
+    "kasa-nord": "https://raw.githubusercontent.com/FrankUsqAbant/kasa-nord/main/docs/preview.webp",
+    "concepto-un-dia": "https://raw.githubusercontent.com/FrankUsqAbant/concepto-un-dia/main/docs/preview.webp",
+    "hostal-aguilar": "https://raw.githubusercontent.com/FrankUsqAbant/hostal-aguilar/main/docs/rooms.jpg",
+    "chavez-originals": "https://raw.githubusercontent.com/FrankUsqAbant/chavez-originals/main/docs/preview.webp",
+    "jireh-pasteleria": "https://raw.githubusercontent.com/FrankUsqAbant/jireh-pasteleria/main/docs/preview.webp",
     "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
     "cascanuez": "https://raw.githubusercontent.com/FrankUsqAbant/cascanuez/master/assets/readme/hero.webp",
     "lomos-libres": "https://raw.githubusercontent.com/FrankUsqAbant/lomos-libres/main/assets/readme/hero.webp",
@@ -380,17 +385,12 @@
     "shekinah-shawarma": "https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/master/assets/readme/hero.webp",
     "abanto.dev": "https://raw.githubusercontent.com/FrankUsqAbant/abanto.dev/main/docs/preview.webp",
     "Proyecto-Library": "https://raw.githubusercontent.com/FrankUsqAbant/Proyecto-Library/master/docs/preview.webp",
-    "astro-sitio-web": "https://raw.githubusercontent.com/FrankUsqAbant/astro-sitio-web/main/Readmee.png",
     "starter-project-eleventy": "https://raw.githubusercontent.com/FrankUsqAbant/starter-project-eleventy/main/code/img/preview.webp",
+    "astro-sitio-web": "https://raw.githubusercontent.com/FrankUsqAbant/astro-sitio-web/main/Readmee.png",
     "parallax": "https://raw.githubusercontent.com/FrankUsqAbant/parallax/master/docs/preview.webp",
     "PokeAPI": "https://raw.githubusercontent.com/FrankUsqAbant/PokeAPI/main/docs/preview.webp",
     "pagina-taller-maquetacion": "https://raw.githubusercontent.com/FrankUsqAbant/pagina-taller-maquetacion/gh-pages/docs/preview.webp",
-    "concepto-un-dia": "https://raw.githubusercontent.com/FrankUsqAbant/concepto-un-dia/main/docs/preview.webp",
-    "jireh-pasteleria": "https://raw.githubusercontent.com/FrankUsqAbant/jireh-pasteleria/main/docs/preview.webp",
-    "chavez-originals": "https://raw.githubusercontent.com/FrankUsqAbant/chavez-originals/main/docs/preview.webp",
-    "hostal-aguilar": "https://raw.githubusercontent.com/FrankUsqAbant/hostal-aguilar/main/docs/rooms.jpg",
     "simple-yoga-elite": "https://raw.githubusercontent.com/FrankUsqAbant/simple-yoga-elite/main/docs/preview.webp",
-    "kasa-nord": "https://raw.githubusercontent.com/FrankUsqAbant/kasa-nord/main/docs/hero.webp",
     "vertice-moda": "https://raw.githubusercontent.com/FrankUsqAbant/vertice-moda/master/imagenes/readme/preview-vertice.webp",
     "aurea-dental": "https://raw.githubusercontent.com/FrankUsqAbant/aurea-dental/master/imagenes/preview-aurea-dental.webp",
     "PlatosYa": "https://raw.githubusercontent.com/FrankUsqAbant/PlatosYa/main/frontend/public/images/Principal.webp"
