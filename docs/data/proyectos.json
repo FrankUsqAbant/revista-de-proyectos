@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "proyectos": [
     {
       "name": "frank-abanto",
@@ -69,7 +69,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/artesano-barra-cevichera",
       "liveUrl": "https://frankusqabant.github.io/artesano-barra-cevichera/",
       "language": "TypeScript",
-      "stars": 2,
+      "stars": 1,
       "tags": [
         "Cajamarca",
         "Demo",
@@ -325,7 +325,7 @@
       "githubUrl": "https://github.com/FrankUsqAbant/vertice-moda",
       "liveUrl": "https://frankusqabant.github.io/vertice-moda/",
       "language": "HTML",
-      "stars": 3,
+      "stars": 2,
       "tags": [
         "Css3",
         "Github-pages",
