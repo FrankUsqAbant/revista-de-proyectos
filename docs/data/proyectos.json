@@ -2,6 +2,83 @@
   "actualizado": "2026-12-26",
   "proyectos": [
     {
+      "name": "artesano-barra-cevichera",
+      "description": "Artesano — Muestra de diseño para una cevichería de Cajamarca: la carta del mediodía clara y la dirección a un toque. No es el sitio oficial.",
+      "githubUrl": "https://github.com/FrankUsqAbant/artesano-barra-cevichera",
+      "liveUrl": "https://frankusqabant.github.io/artesano-barra-cevichera/",
+      "language": "TypeScript",
+      "stars": 1,
+      "tags": [
+        "Cajamarca",
+        "Demo",
+        "Github-pages",
+        "Portfolio",
+        "React"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2026-12-03"
+    },
+    {
+      "name": "lomos-libres",
+      "description": "Lomos Libres — Muestra de diseño para un restaurante de lomos saltados de Cajamarca: elige la carne, el ají y la bebida, y mira el total. No es el sitio oficial.",
+      "githubUrl": "https://github.com/FrankUsqAbant/lomos-libres",
+      "liveUrl": "https://frankusqabant.github.io/lomos-libres/",
+      "language": "TypeScript",
+      "stars": 1,
+      "tags": [
+        "TypeScript"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2026-12-03"
+    },
+    {
+      "name": "cascanuez",
+      "description": "Cascanuez — Muestra de diseño para un café y salón de té de Cajamarca: su carta, su ambiente y cómo llegar, en una página que abre el apetito. No es el sitio oficial.",
+      "githubUrl": "https://github.com/FrankUsqAbant/cascanuez",
+      "liveUrl": "https://frankusqabant.github.io/cascanuez/",
+      "language": "TypeScript",
+      "stars": 1,
+      "tags": [
+        "Cajamarca",
+        "Demo",
+        "Github-pages",
+        "Portfolio",
+        "React"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2026-12-03"
+    },
+    {
+      "name": "shekinah-shawarma",
+      "description": "Shekináh Shawarma — Muestra de diseño para un local de shawarmas en Cajamarca: su carta con todo el sabor y cómo encontrarlos. No es el sitio oficial.",
+      "githubUrl": "https://github.com/FrankUsqAbant/shekinah-shawarma",
+      "liveUrl": "https://frankusqabant.github.io/shekinah-shawarma/",
+      "language": "TypeScript",
+      "stars": 1,
+      "tags": [
+        "Cajamarca",
+        "Demo",
+        "Github-pages",
+        "Portfolio",
+        "React"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2026-12-03"
+    },
+    {
+      "name": "konoha-ramen-sushi",
+      "description": "Konoha — Muestra de diseño para un local de ramen y sushi de Cajamarca: arma tu pedido antes de llamar. No es el sitio oficial.",
+      "githubUrl": "https://github.com/FrankUsqAbant/konoha-ramen-sushi",
+      "liveUrl": "https://frankusqabant.github.io/konoha-ramen-sushi/",
+      "language": "TypeScript",
+      "stars": 1,
+      "tags": [
+        "TypeScript"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2026-12-03"
+    },
+    {
       "name": "vertice-moda",
       "description": "VÉRTICE Moda — Tienda de sastrería masculina con probador digital: el cliente combina prendas en vivo y ve un pago con Yape de muestra.",
       "githubUrl": "https://github.com/FrankUsqAbant/vertice-moda",
@@ -230,83 +307,6 @@
       "createdAt": "2026-08-04"
     },
     {
-      "name": "cascanuez",
-      "description": "Cascanuez — Muestra de diseño para un café y salón de té de Cajamarca: su carta, su ambiente y cómo llegar, en una página que abre el apetito. No es el sitio oficial.",
-      "githubUrl": "https://github.com/FrankUsqAbant/cascanuez",
-      "liveUrl": "https://frankusqabant.github.io/cascanuez/",
-      "language": "TypeScript",
-      "stars": 1,
-      "tags": [
-        "Cajamarca",
-        "Demo",
-        "Github-pages",
-        "Portfolio",
-        "React"
-      ],
-      "updatedAt": "2026-12-04",
-      "createdAt": "2026-12-03"
-    },
-    {
-      "name": "lomos-libres",
-      "description": "Demo de diseño de Lomos Libres (Cajamarca) por abanto.dev. No es el sitio oficial del negocio.",
-      "githubUrl": "https://github.com/FrankUsqAbant/lomos-libres",
-      "liveUrl": "https://frankusqabant.github.io/lomos-libres/",
-      "language": "TypeScript",
-      "stars": 1,
-      "tags": [
-        "TypeScript"
-      ],
-      "updatedAt": "2026-12-04",
-      "createdAt": "2026-12-03"
-    },
-    {
-      "name": "artesano-barra-cevichera",
-      "description": "Artesano — Muestra de diseño para una cevichería de Cajamarca: la carta del mediodía clara y la dirección a un toque. No es el sitio oficial.",
-      "githubUrl": "https://github.com/FrankUsqAbant/artesano-barra-cevichera",
-      "liveUrl": "https://frankusqabant.github.io/artesano-barra-cevichera/",
-      "language": "TypeScript",
-      "stars": 1,
-      "tags": [
-        "Cajamarca",
-        "Demo",
-        "Github-pages",
-        "Portfolio",
-        "React"
-      ],
-      "updatedAt": "2026-12-04",
-      "createdAt": "2026-12-03"
-    },
-    {
-      "name": "konoha-ramen-sushi",
-      "description": "Demo de diseño por abanto.dev · Konoha Ramen & Sushi (Cajamarca). No es el sitio oficial.",
-      "githubUrl": "https://github.com/FrankUsqAbant/konoha-ramen-sushi",
-      "liveUrl": "https://frankusqabant.github.io/konoha-ramen-sushi/",
-      "language": "TypeScript",
-      "stars": 1,
-      "tags": [
-        "TypeScript"
-      ],
-      "updatedAt": "2026-12-04",
-      "createdAt": "2026-12-03"
-    },
-    {
-      "name": "shekinah-shawarma",
-      "description": "Shekináh Shawarma — Muestra de diseño para un local de shawarmas en Cajamarca: su carta con todo el sabor y cómo encontrarlos. No es el sitio oficial.",
-      "githubUrl": "https://github.com/FrankUsqAbant/shekinah-shawarma",
-      "liveUrl": "https://frankusqabant.github.io/shekinah-shawarma/",
-      "language": "TypeScript",
-      "stars": 1,
-      "tags": [
-        "Cajamarca",
-        "Demo",
-        "Github-pages",
-        "Portfolio",
-        "React"
-      ],
-      "updatedAt": "2026-12-04",
-      "createdAt": "2026-12-03"
-    },
-    {
       "name": "abanto.dev",
       "description": "Abanto.dev — sitio completo en React + TypeScript: servicios con demos, proyectos, sección «Aprende», agenda y paleta de comandos",
       "githubUrl": "https://github.com/FrankUsqAbant/abanto.dev",
@@ -355,6 +355,11 @@
     }
   ],
   "imagenes": {
+    "artesano-barra-cevichera": "https://raw.githubusercontent.com/FrankUsqAbant/artesano-barra-cevichera/main/docs/preview.webp",
+    "lomos-libres": "https://raw.githubusercontent.com/FrankUsqAbant/lomos-libres/main/docs/preview.webp",
+    "cascanuez": "https://raw.githubusercontent.com/FrankUsqAbant/cascanuez/main/docs/preview.webp",
+    "shekinah-shawarma": "https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/main/docs/preview.webp",
+    "konoha-ramen-sushi": "https://raw.githubusercontent.com/FrankUsqAbant/konoha-ramen-sushi/main/docs/preview.webp",
     "vertice-moda": "https://raw.githubusercontent.com/FrankUsqAbant/vertice-moda/main/docs/preview.webp",
     "simple-yoga-elite": "https://raw.githubusercontent.com/FrankUsqAbant/simple-yoga-elite/main/docs/preview.webp",
     "aurea-dental": "https://raw.githubusercontent.com/FrankUsqAbant/aurea-dental/main/docs/preview.webp",
@@ -368,11 +373,6 @@
     "hostal-aguilar": "https://raw.githubusercontent.com/FrankUsqAbant/hostal-aguilar/main/docs/rooms.jpg",
     "chavez-originals": "https://raw.githubusercontent.com/FrankUsqAbant/chavez-originals/main/docs/preview.webp",
     "jireh-pasteleria": "https://raw.githubusercontent.com/FrankUsqAbant/jireh-pasteleria/main/docs/preview.webp",
-    "cascanuez": "https://raw.githubusercontent.com/FrankUsqAbant/cascanuez/master/assets/readme/hero.webp",
-    "lomos-libres": "https://raw.githubusercontent.com/FrankUsqAbant/lomos-libres/main/assets/readme/hero.webp",
-    "artesano-barra-cevichera": "https://raw.githubusercontent.com/FrankUsqAbant/artesano-barra-cevichera/main/assets/readme/hero.webp",
-    "konoha-ramen-sushi": "https://raw.githubusercontent.com/FrankUsqAbant/konoha-ramen-sushi/main/assets/readme/hero.webp",
-    "shekinah-shawarma": "https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/master/assets/readme/hero.webp",
     "abanto.dev": "https://raw.githubusercontent.com/FrankUsqAbant/abanto.dev/main/docs/preview.webp",
     "pagina-taller-maquetacion": "https://raw.githubusercontent.com/FrankUsqAbant/pagina-taller-maquetacion/gh-pages/docs/preview.webp",
     "PlatosYa": "https://raw.githubusercontent.com/FrankUsqAbant/PlatosYa/main/frontend/public/images/Principal.webp"
