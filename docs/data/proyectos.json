@@ -2,6 +2,23 @@
   "actualizado": "2026-12-26",
   "proyectos": [
     {
+      "name": "PlatosYa",
+      "description": "PlatosYa — Pedidos para restaurantes: el cliente arma su pedido desde la carta y la cocina lo ve al instante en un tablero.",
+      "githubUrl": "https://github.com/FrankUsqAbant/PlatosYa",
+      "liveUrl": "https://platos-ya.vercel.app",
+      "language": "JavaScript",
+      "stars": 2,
+      "tags": [
+        "Javascript",
+        "Kanban",
+        "Portfolio",
+        "React",
+        "Restaurant"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2026-06-18"
+    },
+    {
       "name": "artesano-barra-cevichera",
       "description": "Artesano — Muestra de diseño para una cevichería de Cajamarca: la carta del mediodía clara y la dirección a un toque. No es el sitio oficial.",
       "githubUrl": "https://github.com/FrankUsqAbant/artesano-barra-cevichera",
@@ -32,18 +49,14 @@
       "createdAt": "2026-12-03"
     },
     {
-      "name": "cascanuez",
-      "description": "Cascanuez — Muestra de diseño para un café y salón de té de Cajamarca: su carta, su ambiente y cómo llegar, en una página que abre el apetito. No es el sitio oficial.",
-      "githubUrl": "https://github.com/FrankUsqAbant/cascanuez",
-      "liveUrl": "https://frankusqabant.github.io/cascanuez/",
+      "name": "konoha-ramen-sushi",
+      "description": "Konoha — Muestra de diseño para un local de ramen y sushi de Cajamarca: arma tu pedido antes de llamar. No es el sitio oficial.",
+      "githubUrl": "https://github.com/FrankUsqAbant/konoha-ramen-sushi",
+      "liveUrl": "https://frankusqabant.github.io/konoha-ramen-sushi/",
       "language": "TypeScript",
       "stars": 1,
       "tags": [
-        "Cajamarca",
-        "Demo",
-        "Github-pages",
-        "Portfolio",
-        "React"
+        "TypeScript"
       ],
       "updatedAt": "2026-12-26",
       "createdAt": "2026-12-03"
@@ -66,14 +79,18 @@
       "createdAt": "2026-12-03"
     },
     {
-      "name": "konoha-ramen-sushi",
-      "description": "Konoha — Muestra de diseño para un local de ramen y sushi de Cajamarca: arma tu pedido antes de llamar. No es el sitio oficial.",
-      "githubUrl": "https://github.com/FrankUsqAbant/konoha-ramen-sushi",
-      "liveUrl": "https://frankusqabant.github.io/konoha-ramen-sushi/",
+      "name": "cascanuez",
+      "description": "Cascanuez — Muestra de diseño para un café y salón de té de Cajamarca: su carta, su ambiente y cómo llegar, en una página que abre el apetito. No es el sitio oficial.",
+      "githubUrl": "https://github.com/FrankUsqAbant/cascanuez",
+      "liveUrl": "https://frankusqabant.github.io/cascanuez/",
       "language": "TypeScript",
       "stars": 1,
       "tags": [
-        "TypeScript"
+        "Cajamarca",
+        "Demo",
+        "Github-pages",
+        "Portfolio",
+        "React"
       ],
       "updatedAt": "2026-12-26",
       "createdAt": "2026-12-03"
@@ -335,31 +352,15 @@
       ],
       "updatedAt": "2026-11-24",
       "createdAt": "2022-04-18"
-    },
-    {
-      "name": "PlatosYa",
-      "description": "PlatosYa — Pedidos para restaurantes: el cliente arma su pedido desde la carta y la cocina lo ve al instante en un tablero.",
-      "githubUrl": "https://github.com/FrankUsqAbant/PlatosYa",
-      "liveUrl": "https://platos-ya.vercel.app",
-      "language": "JavaScript",
-      "stars": 2,
-      "tags": [
-        "Javascript",
-        "Kanban",
-        "Portfolio",
-        "React",
-        "Restaurant"
-      ],
-      "updatedAt": "2026-08-29",
-      "createdAt": "2026-06-18"
     }
   ],
   "imagenes": {
+    "PlatosYa": "https://raw.githubusercontent.com/FrankUsqAbant/PlatosYa/main/docs/preview.webp",
     "artesano-barra-cevichera": "https://raw.githubusercontent.com/FrankUsqAbant/artesano-barra-cevichera/main/docs/preview.webp",
     "lomos-libres": "https://raw.githubusercontent.com/FrankUsqAbant/lomos-libres/main/docs/preview.webp",
-    "cascanuez": "https://raw.githubusercontent.com/FrankUsqAbant/cascanuez/main/docs/preview.webp",
-    "shekinah-shawarma": "https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/main/docs/preview.webp",
     "konoha-ramen-sushi": "https://raw.githubusercontent.com/FrankUsqAbant/konoha-ramen-sushi/main/docs/preview.webp",
+    "shekinah-shawarma": "https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/main/docs/preview.webp",
+    "cascanuez": "https://raw.githubusercontent.com/FrankUsqAbant/cascanuez/main/docs/preview.webp",
     "vertice-moda": "https://raw.githubusercontent.com/FrankUsqAbant/vertice-moda/main/docs/preview.webp",
     "simple-yoga-elite": "https://raw.githubusercontent.com/FrankUsqAbant/simple-yoga-elite/main/docs/preview.webp",
     "aurea-dental": "https://raw.githubusercontent.com/FrankUsqAbant/aurea-dental/main/docs/preview.webp",
@@ -374,7 +375,6 @@
     "chavez-originals": "https://raw.githubusercontent.com/FrankUsqAbant/chavez-originals/main/docs/preview.webp",
     "jireh-pasteleria": "https://raw.githubusercontent.com/FrankUsqAbant/jireh-pasteleria/main/docs/preview.webp",
     "abanto.dev": "https://raw.githubusercontent.com/FrankUsqAbant/abanto.dev/main/docs/preview.webp",
-    "pagina-taller-maquetacion": "https://raw.githubusercontent.com/FrankUsqAbant/pagina-taller-maquetacion/gh-pages/docs/preview.webp",
-    "PlatosYa": "https://raw.githubusercontent.com/FrankUsqAbant/PlatosYa/main/frontend/public/images/Principal.webp"
+    "pagina-taller-maquetacion": "https://raw.githubusercontent.com/FrankUsqAbant/pagina-taller-maquetacion/gh-pages/docs/preview.webp"
   }
 }
