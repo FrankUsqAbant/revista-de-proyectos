@@ -2,6 +2,57 @@
   "actualizado": "2026-12-26",
   "proyectos": [
     {
+      "name": "vertice-moda",
+      "description": "VÉRTICE Moda — Tienda de sastrería masculina con probador digital: el cliente combina prendas en vivo y ve un pago con Yape de muestra.",
+      "githubUrl": "https://github.com/FrankUsqAbant/vertice-moda",
+      "liveUrl": "https://frankusqabant.github.io/vertice-moda/",
+      "language": "HTML",
+      "stars": 2,
+      "tags": [
+        "Css3",
+        "Github-pages",
+        "Html5",
+        "Portfolio",
+        "Responsive-design"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2026-07-30"
+    },
+    {
+      "name": "simple-yoga-elite",
+      "description": "Simple Yoga Elite — Web para un estudio de yoga boutique: transmite calma desde la primera pantalla e invita a reservar una sesión.",
+      "githubUrl": "https://github.com/FrankUsqAbant/simple-yoga-elite",
+      "liveUrl": "https://frankusqabant.github.io/simple-yoga-elite/",
+      "language": "JavaScript",
+      "stars": 2,
+      "tags": [
+        "Github-pages",
+        "Javascript",
+        "Luxury-ui",
+        "Portfolio",
+        "React"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2026-03-13"
+    },
+    {
+      "name": "aurea-dental",
+      "description": "Áurea Dental — Web para una clínica dental: genera confianza con sus especialistas, tratamientos claros y una forma simple de pedir cita.",
+      "githubUrl": "https://github.com/FrankUsqAbant/aurea-dental",
+      "liveUrl": "https://frankusqabant.github.io/aurea-dental/",
+      "language": "HTML",
+      "stars": 2,
+      "tags": [
+        "Css3",
+        "Github-pages",
+        "Html5",
+        "Landing-page",
+        "Portfolio"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2026-07-22"
+    },
+    {
       "name": "starter-project-eleventy",
       "description": "Eleventy Starter — plantilla base para sitios estáticos rápidos con 11ty, Markdown, Nunjucks y modo oscuro · Proyecto de práctica",
       "githubUrl": "https://github.com/FrankUsqAbant/starter-project-eleventy",
@@ -286,57 +337,6 @@
       "createdAt": "2022-04-18"
     },
     {
-      "name": "simple-yoga-elite",
-      "description": "Simple Yoga Elite — Web para un estudio de yoga boutique: transmite calma desde la primera pantalla e invita a reservar una sesión.",
-      "githubUrl": "https://github.com/FrankUsqAbant/simple-yoga-elite",
-      "liveUrl": "https://frankusqabant.github.io/simple-yoga-elite/",
-      "language": "JavaScript",
-      "stars": 2,
-      "tags": [
-        "Github-pages",
-        "Javascript",
-        "Luxury-ui",
-        "Portfolio",
-        "React"
-      ],
-      "updatedAt": "2026-11-17",
-      "createdAt": "2026-03-13"
-    },
-    {
-      "name": "vertice-moda",
-      "description": "VÉRTICE Moda — Tienda de sastrería masculina con probador digital: el cliente combina prendas en vivo y paga con Yape QR.",
-      "githubUrl": "https://github.com/FrankUsqAbant/vertice-moda",
-      "liveUrl": "https://frankusqabant.github.io/vertice-moda/",
-      "language": "HTML",
-      "stars": 2,
-      "tags": [
-        "Css3",
-        "Github-pages",
-        "Html5",
-        "Portfolio",
-        "Responsive-design"
-      ],
-      "updatedAt": "2026-08-29",
-      "createdAt": "2026-07-30"
-    },
-    {
-      "name": "aurea-dental",
-      "description": "Áurea Dental — Web para una clínica dental: genera confianza con sus especialistas, tratamientos claros y una forma simple de pedir cita.",
-      "githubUrl": "https://github.com/FrankUsqAbant/aurea-dental",
-      "liveUrl": "https://frankusqabant.github.io/aurea-dental/",
-      "language": "HTML",
-      "stars": 2,
-      "tags": [
-        "Css3",
-        "Github-pages",
-        "Html5",
-        "Landing-page",
-        "Portfolio"
-      ],
-      "updatedAt": "2026-08-29",
-      "createdAt": "2026-07-22"
-    },
-    {
       "name": "PlatosYa",
       "description": "PlatosYa — Pedidos para restaurantes: el cliente arma su pedido desde la carta y la cocina lo ve al instante en un tablero.",
       "githubUrl": "https://github.com/FrankUsqAbant/PlatosYa",
@@ -355,6 +355,9 @@
     }
   ],
   "imagenes": {
+    "vertice-moda": "https://raw.githubusercontent.com/FrankUsqAbant/vertice-moda/main/docs/preview.webp",
+    "simple-yoga-elite": "https://raw.githubusercontent.com/FrankUsqAbant/simple-yoga-elite/main/docs/preview.webp",
+    "aurea-dental": "https://raw.githubusercontent.com/FrankUsqAbant/aurea-dental/main/docs/preview.webp",
     "starter-project-eleventy": "https://raw.githubusercontent.com/FrankUsqAbant/starter-project-eleventy/main/docs/preview.webp",
     "PokeAPI": "https://raw.githubusercontent.com/FrankUsqAbant/PokeAPI/main/docs/preview.webp",
     "astro-sitio-web": "https://raw.githubusercontent.com/FrankUsqAbant/astro-sitio-web/main/docs/preview.webp",
@@ -372,9 +375,6 @@
     "shekinah-shawarma": "https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/master/assets/readme/hero.webp",
     "abanto.dev": "https://raw.githubusercontent.com/FrankUsqAbant/abanto.dev/main/docs/preview.webp",
     "pagina-taller-maquetacion": "https://raw.githubusercontent.com/FrankUsqAbant/pagina-taller-maquetacion/gh-pages/docs/preview.webp",
-    "simple-yoga-elite": "https://raw.githubusercontent.com/FrankUsqAbant/simple-yoga-elite/main/docs/preview.webp",
-    "vertice-moda": "https://raw.githubusercontent.com/FrankUsqAbant/vertice-moda/master/imagenes/readme/preview-vertice.webp",
-    "aurea-dental": "https://raw.githubusercontent.com/FrankUsqAbant/aurea-dental/master/imagenes/preview-aurea-dental.webp",
     "PlatosYa": "https://raw.githubusercontent.com/FrankUsqAbant/PlatosYa/main/frontend/public/images/Principal.webp"
   }
 }
