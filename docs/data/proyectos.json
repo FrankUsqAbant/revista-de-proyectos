@@ -1,6 +1,55 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "proyectos": [
+    {
+      "name": "astro-sitio-web",
+      "description": "Hogwarts Legacy Fan Site — sitio estático rápido construido con Astro y componentes React · Proyecto de práctica",
+      "githubUrl": "https://github.com/FrankUsqAbant/astro-sitio-web",
+      "liveUrl": "https://frankusqabant.github.io/astro-sitio-web/",
+      "language": "Astro",
+      "stars": 2,
+      "tags": [
+        "Astro",
+        "Github-pages",
+        "React",
+        "Static-site",
+        "Typescript"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2025-11-22"
+    },
+    {
+      "name": "parallax",
+      "description": "Marvel Parallax Experience — sitio interactivo con animaciones de profundidad al hacer scroll con Lax.js · Proyecto de práctica",
+      "githubUrl": "https://github.com/FrankUsqAbant/parallax",
+      "liveUrl": "https://frankusqabant.github.io/parallax/",
+      "language": "CSS",
+      "stars": 3,
+      "tags": [
+        "Css3",
+        "Html5",
+        "Javascript",
+        "Lax-js",
+        "Parallax"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2022-07-15"
+    },
+    {
+      "name": "frank-abanto",
+      "description": "Frank Abanto — portafolio de un solo archivo: titular bordado con canvas y WebGL, y proyectos leídos de GitHub",
+      "githubUrl": "https://github.com/FrankUsqAbant/frank-abanto",
+      "liveUrl": "https://frank-abanto.pages.dev",
+      "language": "HTML",
+      "stars": 3,
+      "tags": [
+        "Cloudflare-pages",
+        "Html5",
+        "Webgl"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2026-11-15"
+    },
     {
       "name": "kasa-nord",
       "description": "Kasa Nord — Página para una inmobiliaria de lujo en Lima: presenta cada propiedad con calma y lleva al cliente a pedir su visita.",
@@ -77,21 +126,6 @@
       ],
       "updatedAt": "2026-12-25",
       "createdAt": "2026-11-07"
-    },
-    {
-      "name": "frank-abanto",
-      "description": "Frank Abanto — portafolio de un solo archivo: titular bordado con canvas y WebGL, y proyectos leídos de GitHub",
-      "githubUrl": "https://github.com/FrankUsqAbant/frank-abanto",
-      "liveUrl": "https://frank-abanto.pages.dev",
-      "language": "HTML",
-      "stars": 3,
-      "tags": [
-        "Cloudflare-pages",
-        "Html5",
-        "Webgl"
-      ],
-      "updatedAt": "2026-12-19",
-      "createdAt": "2026-11-15"
     },
     {
       "name": "FrankUsqAbant.github.io",
@@ -235,40 +269,6 @@
       "createdAt": "2024-08-22"
     },
     {
-      "name": "astro-sitio-web",
-      "description": "Hogwarts Legacy Fan Site — sitio estático rápido construido con Astro y componentes React · Proyecto de práctica",
-      "githubUrl": "https://github.com/FrankUsqAbant/astro-sitio-web",
-      "liveUrl": "https://frankusqabant.github.io/astro-sitio-web/",
-      "language": "Astro",
-      "stars": 2,
-      "tags": [
-        "Astro",
-        "Github-pages",
-        "React",
-        "Static-site",
-        "Typescript"
-      ],
-      "updatedAt": "2026-11-24",
-      "createdAt": "2025-11-22"
-    },
-    {
-      "name": "parallax",
-      "description": "Marvel Parallax Experience — sitio interactivo con animaciones de profundidad al hacer scroll con Lax.js · Proyecto de práctica",
-      "githubUrl": "https://github.com/FrankUsqAbant/parallax",
-      "liveUrl": "https://frankusqabant.github.io/parallax/",
-      "language": "CSS",
-      "stars": 3,
-      "tags": [
-        "Css3",
-        "Html5",
-        "Javascript",
-        "Lax-js",
-        "Parallax"
-      ],
-      "updatedAt": "2026-11-24",
-      "createdAt": "2022-07-15"
-    },
-    {
       "name": "PokeAPI",
       "description": "Pokédex Next-Gen — explorador interactivo de los 151 Pokémon de Kanto con filtros por tipo y datos de PokéAPI · Proyecto de práctica",
       "githubUrl": "https://github.com/FrankUsqAbant/PokeAPI",
@@ -372,12 +372,14 @@
     }
   ],
   "imagenes": {
+    "astro-sitio-web": "https://raw.githubusercontent.com/FrankUsqAbant/astro-sitio-web/main/docs/preview.webp",
+    "parallax": "https://raw.githubusercontent.com/FrankUsqAbant/parallax/master/docs/preview.webp",
+    "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
     "kasa-nord": "https://raw.githubusercontent.com/FrankUsqAbant/kasa-nord/main/docs/preview.webp",
     "concepto-un-dia": "https://raw.githubusercontent.com/FrankUsqAbant/concepto-un-dia/main/docs/preview.webp",
     "hostal-aguilar": "https://raw.githubusercontent.com/FrankUsqAbant/hostal-aguilar/main/docs/rooms.jpg",
     "chavez-originals": "https://raw.githubusercontent.com/FrankUsqAbant/chavez-originals/main/docs/preview.webp",
     "jireh-pasteleria": "https://raw.githubusercontent.com/FrankUsqAbant/jireh-pasteleria/main/docs/preview.webp",
-    "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
     "cascanuez": "https://raw.githubusercontent.com/FrankUsqAbant/cascanuez/master/assets/readme/hero.webp",
     "lomos-libres": "https://raw.githubusercontent.com/FrankUsqAbant/lomos-libres/main/assets/readme/hero.webp",
     "artesano-barra-cevichera": "https://raw.githubusercontent.com/FrankUsqAbant/artesano-barra-cevichera/main/assets/readme/hero.webp",
@@ -386,8 +388,6 @@
     "abanto.dev": "https://raw.githubusercontent.com/FrankUsqAbant/abanto.dev/main/docs/preview.webp",
     "Proyecto-Library": "https://raw.githubusercontent.com/FrankUsqAbant/Proyecto-Library/master/docs/preview.webp",
     "starter-project-eleventy": "https://raw.githubusercontent.com/FrankUsqAbant/starter-project-eleventy/main/code/img/preview.webp",
-    "astro-sitio-web": "https://raw.githubusercontent.com/FrankUsqAbant/astro-sitio-web/main/Readmee.png",
-    "parallax": "https://raw.githubusercontent.com/FrankUsqAbant/parallax/master/docs/preview.webp",
     "PokeAPI": "https://raw.githubusercontent.com/FrankUsqAbant/PokeAPI/main/docs/preview.webp",
     "pagina-taller-maquetacion": "https://raw.githubusercontent.com/FrankUsqAbant/pagina-taller-maquetacion/gh-pages/docs/preview.webp",
     "simple-yoga-elite": "https://raw.githubusercontent.com/FrankUsqAbant/simple-yoga-elite/main/docs/preview.webp",
