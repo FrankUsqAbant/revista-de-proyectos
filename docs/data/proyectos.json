@@ -36,23 +36,6 @@
       "createdAt": "2025-03-22"
     },
     {
-      "name": "Proyecto-Library",
-      "description": "Leer es Pensar — biblioteca digital de clásicos de dominio público con Next.js, TypeScript y Tailwind CSS · Proyecto de práctica",
-      "githubUrl": "https://github.com/FrankUsqAbant/Proyecto-Library",
-      "liveUrl": "https://frankusqabant.github.io/Proyecto-Library/",
-      "language": "TypeScript",
-      "stars": 1,
-      "tags": [
-        "Github-pages",
-        "Nextjs",
-        "React",
-        "Tailwindcss",
-        "Typescript"
-      ],
-      "updatedAt": "2026-12-26",
-      "createdAt": "2026-07-22"
-    },
-    {
       "name": "astro-sitio-web",
       "description": "Hogwarts Legacy Fan Site — sitio estático rápido construido con Astro y componentes React · Proyecto de práctica",
       "githubUrl": "https://github.com/FrankUsqAbant/astro-sitio-web",
@@ -374,7 +357,6 @@
   "imagenes": {
     "starter-project-eleventy": "https://raw.githubusercontent.com/FrankUsqAbant/starter-project-eleventy/main/docs/preview.webp",
     "PokeAPI": "https://raw.githubusercontent.com/FrankUsqAbant/PokeAPI/main/docs/preview.webp",
-    "Proyecto-Library": "https://raw.githubusercontent.com/FrankUsqAbant/Proyecto-Library/master/docs/preview.webp",
     "astro-sitio-web": "https://raw.githubusercontent.com/FrankUsqAbant/astro-sitio-web/main/docs/preview.webp",
     "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
     "parallax": "https://raw.githubusercontent.com/FrankUsqAbant/parallax/master/docs/preview.webp",
