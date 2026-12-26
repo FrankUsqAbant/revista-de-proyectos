@@ -2,6 +2,72 @@
   "actualizado": "2026-12-26",
   "proyectos": [
     {
+      "name": "frank-abanto",
+      "description": "Frank Abanto — portafolio de un solo archivo: titular bordado con canvas y WebGL, y proyectos leídos de GitHub",
+      "githubUrl": "https://github.com/FrankUsqAbant/frank-abanto",
+      "liveUrl": "https://frank-abanto.pages.dev",
+      "language": "HTML",
+      "stars": 3,
+      "tags": [
+        "Cloudflare-pages",
+        "Html5",
+        "Webgl"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2026-11-15"
+    },
+    {
+      "name": "starter-project-eleventy",
+      "description": "Eleventy Starter — plantilla base para sitios estáticos rápidos con 11ty, Markdown, Nunjucks y modo oscuro · Proyecto de práctica",
+      "githubUrl": "https://github.com/FrankUsqAbant/starter-project-eleventy",
+      "liveUrl": "https://frankusqabant.github.io/starter-project-eleventy/",
+      "language": "Nunjucks",
+      "stars": 2,
+      "tags": [
+        "11ty",
+        "Eleventy",
+        "Github-pages",
+        "Nunjucks",
+        "Static-site"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2024-08-22"
+    },
+    {
+      "name": "Proyecto-Library",
+      "description": "Read is to Think — biblioteca digital de clásicos de dominio público con Next.js, TypeScript y Tailwind CSS · Proyecto de práctica",
+      "githubUrl": "https://github.com/FrankUsqAbant/Proyecto-Library",
+      "liveUrl": "https://frankusqabant.github.io/Proyecto-Library/",
+      "language": "TypeScript",
+      "stars": 1,
+      "tags": [
+        "Github-pages",
+        "Nextjs",
+        "React",
+        "Tailwindcss",
+        "Typescript"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2026-07-22"
+    },
+    {
+      "name": "PokeAPI",
+      "description": "Pokédex Next-Gen — explorador interactivo de los 151 Pokémon de Kanto con filtros por tipo y datos de PokéAPI · Proyecto de práctica",
+      "githubUrl": "https://github.com/FrankUsqAbant/PokeAPI",
+      "liveUrl": "https://frankusqabant.github.io/PokeAPI/",
+      "language": "CSS",
+      "stars": 1,
+      "tags": [
+        "Css3",
+        "Github-pages",
+        "Javascript",
+        "Pokeapi",
+        "Rest-api"
+      ],
+      "updatedAt": "2026-12-26",
+      "createdAt": "2025-03-22"
+    },
+    {
       "name": "astro-sitio-web",
       "description": "Hogwarts Legacy Fan Site — sitio estático rápido construido con Astro y componentes React · Proyecto de práctica",
       "githubUrl": "https://github.com/FrankUsqAbant/astro-sitio-web",
@@ -34,21 +100,6 @@
       ],
       "updatedAt": "2026-12-26",
       "createdAt": "2022-07-15"
-    },
-    {
-      "name": "frank-abanto",
-      "description": "Frank Abanto — portafolio de un solo archivo: titular bordado con canvas y WebGL, y proyectos leídos de GitHub",
-      "githubUrl": "https://github.com/FrankUsqAbant/frank-abanto",
-      "liveUrl": "https://frank-abanto.pages.dev",
-      "language": "HTML",
-      "stars": 3,
-      "tags": [
-        "Cloudflare-pages",
-        "Html5",
-        "Webgl"
-      ],
-      "updatedAt": "2026-12-26",
-      "createdAt": "2026-11-15"
     },
     {
       "name": "kasa-nord",
@@ -235,57 +286,6 @@
       "createdAt": "2026-11-12"
     },
     {
-      "name": "Proyecto-Library",
-      "description": "Read is to Think — biblioteca digital de clásicos de dominio público con Next.js, TypeScript y Tailwind CSS · Proyecto de práctica",
-      "githubUrl": "https://github.com/FrankUsqAbant/Proyecto-Library",
-      "liveUrl": "https://frankusqabant.github.io/Proyecto-Library/",
-      "language": "TypeScript",
-      "stars": 1,
-      "tags": [
-        "Github-pages",
-        "Nextjs",
-        "React",
-        "Tailwindcss",
-        "Typescript"
-      ],
-      "updatedAt": "2026-11-24",
-      "createdAt": "2026-07-22"
-    },
-    {
-      "name": "starter-project-eleventy",
-      "description": "Eleventy Starter — plantilla base para sitios estáticos rápidos con 11ty, Markdown, Nunjucks y modo oscuro · Proyecto de práctica",
-      "githubUrl": "https://github.com/FrankUsqAbant/starter-project-eleventy",
-      "liveUrl": "https://frankusqabant.github.io/starter-project-eleventy/",
-      "language": "Nunjucks",
-      "stars": 2,
-      "tags": [
-        "11ty",
-        "Eleventy",
-        "Github-pages",
-        "Nunjucks",
-        "Static-site"
-      ],
-      "updatedAt": "2026-11-24",
-      "createdAt": "2024-08-22"
-    },
-    {
-      "name": "PokeAPI",
-      "description": "Pokédex Next-Gen — explorador interactivo de los 151 Pokémon de Kanto con filtros por tipo y datos de PokéAPI · Proyecto de práctica",
-      "githubUrl": "https://github.com/FrankUsqAbant/PokeAPI",
-      "liveUrl": "https://frankusqabant.github.io/PokeAPI/",
-      "language": "CSS",
-      "stars": 1,
-      "tags": [
-        "Css3",
-        "Github-pages",
-        "Javascript",
-        "Pokeapi",
-        "Rest-api"
-      ],
-      "updatedAt": "2026-11-24",
-      "createdAt": "2025-03-22"
-    },
-    {
       "name": "pagina-taller-maquetacion",
       "description": "Portafolio CV Vanilla — maquetación editorial con HTML, CSS y JavaScript sin frameworks · Proyecto de práctica",
       "githubUrl": "https://github.com/FrankUsqAbant/pagina-taller-maquetacion",
@@ -372,9 +372,12 @@
     }
   ],
   "imagenes": {
+    "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
+    "starter-project-eleventy": "https://raw.githubusercontent.com/FrankUsqAbant/starter-project-eleventy/main/code/img/preview.webp",
+    "Proyecto-Library": "https://raw.githubusercontent.com/FrankUsqAbant/Proyecto-Library/master/docs/preview.webp",
+    "PokeAPI": "https://raw.githubusercontent.com/FrankUsqAbant/PokeAPI/main/docs/preview.webp",
     "astro-sitio-web": "https://raw.githubusercontent.com/FrankUsqAbant/astro-sitio-web/main/docs/preview.webp",
     "parallax": "https://raw.githubusercontent.com/FrankUsqAbant/parallax/master/docs/preview.webp",
-    "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
     "kasa-nord": "https://raw.githubusercontent.com/FrankUsqAbant/kasa-nord/main/docs/preview.webp",
     "concepto-un-dia": "https://raw.githubusercontent.com/FrankUsqAbant/concepto-un-dia/main/docs/preview.webp",
     "hostal-aguilar": "https://raw.githubusercontent.com/FrankUsqAbant/hostal-aguilar/main/docs/rooms.jpg",
@@ -386,9 +389,6 @@
     "konoha-ramen-sushi": "https://raw.githubusercontent.com/FrankUsqAbant/konoha-ramen-sushi/main/assets/readme/hero.webp",
     "shekinah-shawarma": "https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/master/assets/readme/hero.webp",
     "abanto.dev": "https://raw.githubusercontent.com/FrankUsqAbant/abanto.dev/main/docs/preview.webp",
-    "Proyecto-Library": "https://raw.githubusercontent.com/FrankUsqAbant/Proyecto-Library/master/docs/preview.webp",
-    "starter-project-eleventy": "https://raw.githubusercontent.com/FrankUsqAbant/starter-project-eleventy/main/code/img/preview.webp",
-    "PokeAPI": "https://raw.githubusercontent.com/FrankUsqAbant/PokeAPI/main/docs/preview.webp",
     "pagina-taller-maquetacion": "https://raw.githubusercontent.com/FrankUsqAbant/pagina-taller-maquetacion/gh-pages/docs/preview.webp",
     "simple-yoga-elite": "https://raw.githubusercontent.com/FrankUsqAbant/simple-yoga-elite/main/docs/preview.webp",
     "vertice-moda": "https://raw.githubusercontent.com/FrankUsqAbant/vertice-moda/master/imagenes/readme/preview-vertice.webp",
