@@ -1,6 +1,23 @@
 {
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "proyectos": [
+    {
+      "name": "shekinah-shawarma",
+      "description": "Shekináh Shawarma — Muestra de diseño para un local de shawarmas en Cajamarca: su carta con todo el sabor y cómo encontrarlos. No es el sitio oficial.",
+      "githubUrl": "https://github.com/FrankUsqAbant/shekinah-shawarma",
+      "liveUrl": "https://frankusqabant.github.io/shekinah-shawarma/",
+      "language": "TypeScript",
+      "stars": 1,
+      "tags": [
+        "Cajamarca",
+        "Demo",
+        "Github-pages",
+        "Portfolio",
+        "React"
+      ],
+      "updatedAt": "2026-12-27",
+      "createdAt": "2026-12-03"
+    },
     {
       "name": "PlatosYa",
       "description": "PlatosYa — Pedidos para restaurantes: el cliente arma su pedido desde la carta y la cocina lo ve al instante en un tablero.",
@@ -57,23 +74,6 @@
       "stars": 1,
       "tags": [
         "TypeScript"
-      ],
-      "updatedAt": "2026-12-26",
-      "createdAt": "2026-12-03"
-    },
-    {
-      "name": "shekinah-shawarma",
-      "description": "Shekináh Shawarma — Muestra de diseño para un local de shawarmas en Cajamarca: su carta con todo el sabor y cómo encontrarlos. No es el sitio oficial.",
-      "githubUrl": "https://github.com/FrankUsqAbant/shekinah-shawarma",
-      "liveUrl": "https://frankusqabant.github.io/shekinah-shawarma/",
-      "language": "TypeScript",
-      "stars": 1,
-      "tags": [
-        "Cajamarca",
-        "Demo",
-        "Github-pages",
-        "Portfolio",
-        "React"
       ],
       "updatedAt": "2026-12-26",
       "createdAt": "2026-12-03"
@@ -355,11 +355,11 @@
     }
   ],
   "imagenes": {
+    "shekinah-shawarma": "https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/main/docs/preview.webp",
     "PlatosYa": "https://raw.githubusercontent.com/FrankUsqAbant/PlatosYa/main/docs/preview.webp",
     "artesano-barra-cevichera": "https://raw.githubusercontent.com/FrankUsqAbant/artesano-barra-cevichera/main/docs/preview.webp",
     "lomos-libres": "https://raw.githubusercontent.com/FrankUsqAbant/lomos-libres/main/docs/preview.webp",
     "konoha-ramen-sushi": "https://raw.githubusercontent.com/FrankUsqAbant/konoha-ramen-sushi/main/docs/preview.webp",
-    "shekinah-shawarma": "https://raw.githubusercontent.com/FrankUsqAbant/shekinah-shawarma/main/docs/preview.webp",
     "cascanuez": "https://raw.githubusercontent.com/FrankUsqAbant/cascanuez/main/docs/preview.webp",
     "vertice-moda": "https://raw.githubusercontent.com/FrankUsqAbant/vertice-moda/main/docs/preview.webp",
     "simple-yoga-elite": "https://raw.githubusercontent.com/FrankUsqAbant/simple-yoga-elite/main/docs/preview.webp",
