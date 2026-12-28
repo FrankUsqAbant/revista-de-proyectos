@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "proyectos": [
     {
       "name": "simple-yoga-elite",
@@ -53,6 +53,23 @@
       "createdAt": "2025-11-22"
     },
     {
+      "name": "hostal-aguilar",
+      "description": "Hostal Aguilar — Web para un hostal de Cajamarca: el viajero ve las habitaciones, reserva por WhatsApp y el dueño lo administra todo desde su panel.",
+      "githubUrl": "https://github.com/FrankUsqAbant/hostal-aguilar",
+      "liveUrl": "https://hostal-aguilar.pages.dev",
+      "language": "TypeScript",
+      "stars": 2,
+      "tags": [
+        "Cloudflare-pages",
+        "Featured",
+        "Portfolio",
+        "React",
+        "Supabase"
+      ],
+      "updatedAt": "2026-12-27",
+      "createdAt": "2026-11-08"
+    },
+    {
       "name": "PlatosYa",
       "description": "PlatosYa — Pedidos para restaurantes: el cliente arma su pedido desde la carta y la cocina lo ve al instante en un tablero.",
       "githubUrl": "https://github.com/FrankUsqAbant/PlatosYa",
@@ -102,23 +119,6 @@
       ],
       "updatedAt": "2026-12-27",
       "createdAt": "2026-11-07"
-    },
-    {
-      "name": "hostal-aguilar",
-      "description": "Hostal Aguilar — Web para un hostal de Cajamarca: el viajero ve las habitaciones, reserva por WhatsApp y el dueño lo administra todo desde su panel.",
-      "githubUrl": "https://github.com/FrankUsqAbant/hostal-aguilar",
-      "liveUrl": "https://hostal-aguilar.pages.dev",
-      "language": "TypeScript",
-      "stars": 2,
-      "tags": [
-        "Cloudflare-pages",
-        "Featured",
-        "Portfolio",
-        "React",
-        "Supabase"
-      ],
-      "updatedAt": "2026-12-27",
-      "createdAt": "2026-11-08"
     },
     {
       "name": "konoha-ramen-sushi",
@@ -358,10 +358,10 @@
     "simple-yoga-elite": "https://raw.githubusercontent.com/FrankUsqAbant/simple-yoga-elite/main/docs/preview.webp",
     "starter-project-eleventy": "https://raw.githubusercontent.com/FrankUsqAbant/starter-project-eleventy/main/docs/preview.webp",
     "astro-sitio-web": "https://raw.githubusercontent.com/FrankUsqAbant/astro-sitio-web/main/docs/preview.webp",
+    "hostal-aguilar": "https://raw.githubusercontent.com/FrankUsqAbant/hostal-aguilar/main/docs/rooms.jpg",
     "PlatosYa": "https://raw.githubusercontent.com/FrankUsqAbant/PlatosYa/main/docs/preview.webp",
     "chavez-originals": "https://raw.githubusercontent.com/FrankUsqAbant/chavez-originals/main/docs/preview.webp",
     "jireh-pasteleria": "https://raw.githubusercontent.com/FrankUsqAbant/jireh-pasteleria/main/docs/preview.webp",
-    "hostal-aguilar": "https://raw.githubusercontent.com/FrankUsqAbant/hostal-aguilar/main/docs/rooms.jpg",
     "konoha-ramen-sushi": "https://raw.githubusercontent.com/FrankUsqAbant/konoha-ramen-sushi/main/docs/preview.webp",
     "frank-abanto": "https://frankusqabant.github.io/revista-de-proyectos/capturas/frank-abanto.webp",
     "artesano-barra-cevichera": "https://raw.githubusercontent.com/FrankUsqAbant/artesano-barra-cevichera/main/docs/preview.webp",
